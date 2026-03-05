@@ -1,0 +1,7174 @@
+[
+  {
+    "domain": "cashier1.betroyalcasino.com",
+    "live_date": "2006-06-08T00:00:00"
+  },
+  {
+    "domain": "www.normandiecasino.com",
+    "live_date": "2005-04-23T00:00:00"
+  },
+  {
+    "domain": "admin.betroyalcasino.com",
+    "live_date": "2005-06-08T00:00:00"
+  },
+  {
+    "domain": "secure.betroyalcasino.com",
+    "live_date": "2006-06-08T00:00:00"
+  },
+  {
+    "domain": "casinosolei.com",
+    "live_date": "2004-11-30T00:00:00"
+  },
+  {
+    "domain": "info@restauranterealcasino.com",
+    "live_date": "2013-05-06T08:20:41"
+  },
+  {
+    "domain": "www2.casino.com",
+    "live_date": "2014-05-19T00:00:00"
+  },
+  {
+    "domain": "www.casinoalmighty.com",
+    "live_date": "2010-07-22T00:00:00"
+  },
+  {
+    "domain": "secure.banque-casino.fr",
+    "live_date": "2010-09-23T00:00:00"
+  },
+  {
+    "domain": "register.winstarworldcasinohotel.com",
+    "live_date": "2010-07-22T00:00:00"
+  },
+  {
+    "domain": "groupe-casino.fr",
+    "live_date": "2009-09-02T00:00:00"
+  },
+  {
+    "domain": "register.winstarworldcasino.com",
+    "live_date": "2009-09-17T00:00:00"
+  },
+  {
+    "domain": "exchange.menomineecasinoresort.com",
+    "live_date": "2010-05-26T00:00:00"
+  },
+  {
+    "domain": "lyncdiscover.menomineecasinoresort.com",
+    "live_date": "2010-05-26T00:00:00"
+  },
+  {
+    "domain": "reservations.menomineecasinoresort.com",
+    "live_date": "2010-05-26T00:00:00"
+  },
+  {
+    "domain": "sip.menomineecasinoresort.com",
+    "live_date": "2010-05-26T00:00:00"
+  },
+  {
+    "domain": "mail.royalbeachcasino.net",
+    "live_date": "2011-02-15T00:00:00"
+  },
+  {
+    "domain": "royal resort casino-st. kitts- inc.",
+    "live_date": "2011-02-15T00:00:00"
+  },
+  {
+    "domain": "autodiscover.hgcasino.com",
+    "live_date": "2009-06-03T00:00:00"
+  },
+  {
+    "domain": "mail.hgcasino.com",
+    "live_date": "2009-06-03T00:00:00"
+  },
+  {
+    "domain": "royalflush.hgcasino.com",
+    "live_date": "2009-06-03T00:00:00"
+  },
+  {
+    "domain": "sip-edge-webconf.groupe-casino.fr",
+    "live_date": "2010-11-18T00:00:00"
+  },
+  {
+    "domain": "games.doxxcasino.com",
+    "live_date": "2008-04-14T00:00:00"
+  },
+  {
+    "domain": "reservations.cannerycasinos.com",
+    "live_date": "2008-04-01T00:00:00"
+  },
+  {
+    "domain": "www.yachting-casino.com",
+    "live_date": "2009-04-07T00:00:00"
+  },
+  {
+    "domain": "www.monte-casino.com",
+    "live_date": "2009-04-07T00:00:00"
+  },
+  {
+    "domain": "www.mondo-casino.com",
+    "live_date": "2009-07-02T00:00:00"
+  },
+  {
+    "domain": "complementaire-sante.banque-casino.fr",
+    "live_date": "2009-08-26T08:12:25"
+  },
+  {
+    "domain": "owa2.stormcasinos.com",
+    "live_date": "2008-08-22T00:00:00"
+  },
+  {
+    "domain": "storm international casino services b.v.",
+    "live_date": "2008-08-22T00:00:00"
+  },
+  {
+    "domain": "www.banque-casino.fr",
+    "live_date": "2010-04-29T00:00:00"
+  },
+  {
+    "domain": "bdd.backoffice.banque-casino.fr",
+    "live_date": "2009-12-11T00:00:00"
+  },
+  {
+    "domain": "www3.banque-casino.fr",
+    "live_date": "2010-04-29T00:00:00"
+  },
+  {
+    "domain": "mail.creeknationcasino.com",
+    "live_date": "2008-07-30T00:00:00"
+  },
+  {
+    "domain": "www-rec.banque-casino.fr",
+    "live_date": "2010-04-29T00:00:00"
+  },
+  {
+    "domain": "www.reservations.mountairycasino.com",
+    "live_date": "2008-03-10T00:00:00"
+  },
+  {
+    "domain": "mail.casino-technology.com",
+    "live_date": "2008-01-25T00:00:00"
+  },
+  {
+    "domain": "chn.fallsviewcasinoresort.com",
+    "live_date": "2008-12-05T18:42:53"
+  },
+  {
+    "domain": "www.casinodebadajoz.es",
+    "live_date": "2009-03-10T16:19:10"
+  },
+  {
+    "domain": "casinoniagara.com",
+    "live_date": "2008-08-29T18:45:29"
+  },
+  {
+    "domain": "www.fallsviewcasinoresort.com",
+    "live_date": "2009-05-06T20:34:06"
+  },
+  {
+    "domain": "www.casinovenezia.it",
+    "live_date": "2008-12-09T00:00:00"
+  },
+  {
+    "domain": "www.casinopauma.com",
+    "live_date": "2008-08-12T00:00:00"
+  },
+  {
+    "domain": "secure.motorcitycasino.com",
+    "live_date": "2008-05-29T00:00:00"
+  },
+  {
+    "domain": "fitzwilliam casino - dublinbet.com",
+    "live_date": "2008-04-02T07:42:23"
+  },
+  {
+    "domain": "quapawcasino.com",
+    "live_date": "2007-10-22T00:00:00"
+  },
+  {
+    "domain": "wide world of raffles & casino inc.",
+    "live_date": "2007-06-19T00:00:00"
+  },
+  {
+    "domain": "oranje casino ltd.",
+    "live_date": "2007-05-29T00:00:00"
+  },
+  {
+    "domain": "secure.oranjecasino.com",
+    "live_date": "2007-05-29T00:00:00"
+  },
+  {
+    "domain": "www.smartlivecasino.com",
+    "live_date": "2006-07-19T00:00:00"
+  },
+  {
+    "domain": "www.casinostrategycards.com",
+    "live_date": "2007-04-17T21:06:27"
+  },
+  {
+    "domain": "casinoenterprisemanagement.com",
+    "live_date": "2009-06-01T16:22:37"
+  },
+  {
+    "domain": "www.casinoenterprisemanagement.com",
+    "live_date": "2009-06-01T16:22:37"
+  },
+  {
+    "domain": "www.mountairyresortandcasino.com",
+    "live_date": "2007-04-02T16:46:45"
+  },
+  {
+    "domain": "gacmail.goldenacorncasino.com",
+    "live_date": "2007-10-05T00:00:00"
+  },
+  {
+    "domain": "reservations.grcasinos.com",
+    "live_date": "2008-05-05T00:00:00"
+  },
+  {
+    "domain": "www.casino-broceliande.com",
+    "live_date": "2008-09-25T00:00:00"
+  },
+  {
+    "domain": "secure.palacasino.com",
+    "live_date": "2007-03-08T00:00:00"
+  },
+  {
+    "domain": "www.hollywoodcasinotunica.com",
+    "live_date": "2006-05-23T00:00:00"
+  },
+  {
+    "domain": "stat.casino.com",
+    "live_date": "2010-08-10T00:00:00"
+  },
+  {
+    "domain": "adv.casino.com",
+    "live_date": "2008-08-18T00:00:00"
+  },
+  {
+    "domain": "jobs.desertdiamondcasino.com",
+    "live_date": "2008-12-19T00:00:00"
+  },
+  {
+    "domain": "sip.groupe-casino.fr",
+    "live_date": "2009-11-23T00:00:00"
+  },
+  {
+    "domain": "investor.tlccasinos.com",
+    "live_date": "2009-11-04T00:00:00"
+  },
+  {
+    "domain": "tlc casino enterprises, inc.",
+    "live_date": "2009-11-04T00:00:00"
+  },
+  {
+    "domain": "reservations.harlowscasino.com",
+    "live_date": "2008-02-21T00:00:00"
+  },
+  {
+    "domain": "www.reservations.svcasinoresort.com",
+    "live_date": "2010-03-25T00:00:00"
+  },
+  {
+    "domain": "webmail.vviewcasino.com",
+    "live_date": "2009-11-23T00:00:00"
+  },
+  {
+    "domain": "www.shop.groupe-casino.fr",
+    "live_date": "2009-07-16T00:00:00"
+  },
+  {
+    "domain": "reservations.palacasino.com",
+    "live_date": "2007-04-25T00:00:00"
+  },
+  {
+    "domain": "www.casino.com",
+    "live_date": "2009-09-01T00:00:00"
+  },
+  {
+    "domain": "it.casino.com",
+    "live_date": "2008-10-31T00:00:00"
+  },
+  {
+    "domain": "affiliates.casino.com",
+    "live_date": "2008-10-28T00:00:00"
+  },
+  {
+    "domain": "www.littlerivercasino.com",
+    "live_date": "2009-08-12T00:00:00"
+  },
+  {
+    "domain": "webmail.groupe-casino.fr",
+    "live_date": "2009-07-15T00:00:00"
+  },
+  {
+    "domain": "reservations.littlerivercasino.com",
+    "live_date": "2009-04-22T00:00:00"
+  },
+  {
+    "domain": "www.jacksoncasino.com",
+    "live_date": "2006-05-10T00:00:00"
+  },
+  {
+    "domain": "www.lcocasino.com",
+    "live_date": "2007-07-12T00:00:00"
+  },
+  {
+    "domain": "casinocontrol.nsw.gov.au",
+    "live_date": "2009-08-05T00:00:00"
+  },
+  {
+    "domain": "www.casinocontrol.nsw.gov.au",
+    "live_date": "2009-08-05T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casinoaz.com",
+    "live_date": "2008-05-26T00:00:00"
+  },
+  {
+    "domain": "svrwebmail.casino.local",
+    "live_date": "2008-05-26T00:00:00"
+  },
+  {
+    "domain": "webmail.casinoaz.com",
+    "live_date": "2008-05-26T00:00:00"
+  },
+  {
+    "domain": "resorts international hotel and casino, inc.",
+    "live_date": "2010-07-28T21:31:31"
+  },
+  {
+    "domain": "www.mountairycasino.com",
+    "live_date": "2009-11-25T18:01:22"
+  },
+  {
+    "domain": "www.casinoaz.com",
+    "live_date": "2008-07-11T22:24:59"
+  },
+  {
+    "domain": "www.bluechipcasinochips.com",
+    "live_date": "2008-12-09T18:12:32"
+  },
+  {
+    "domain": "wirelessmail.casinoaz.com",
+    "live_date": "2007-08-16T16:56:24"
+  },
+  {
+    "domain": "www.casino-for-me.com",
+    "live_date": "2006-09-06T16:04:11"
+  },
+  {
+    "domain": "guestaccess.skyutecasino.com",
+    "live_date": "2011-08-27T00:00:00"
+  },
+  {
+    "domain": "skyutecasino.com",
+    "live_date": "2011-08-27T00:00:00"
+  },
+  {
+    "domain": "access.greektowncasino.net",
+    "live_date": "2013-02-11T00:00:00"
+  },
+  {
+    "domain": "ticasino.com",
+    "live_date": "2013-02-05T00:00:00"
+  },
+  {
+    "domain": "portal.casinoqueen.com",
+    "live_date": "2015-08-06T19:28:50"
+  },
+  {
+    "domain": "autodiscover.casinoqueen.com",
+    "live_date": "2015-03-06T11:44:36"
+  },
+  {
+    "domain": "cqmail.casinoqueen.com",
+    "live_date": "2015-03-06T11:44:36"
+  },
+  {
+    "domain": "autodiscover.parklanecasino.co.uk",
+    "live_date": "2015-08-12T00:00:00"
+  },
+  {
+    "domain": "ex01.parklanecasino.co.uk",
+    "live_date": "2015-08-12T00:00:00"
+  },
+  {
+    "domain": "ex02.parklanecasino.co.uk",
+    "live_date": "2015-08-12T00:00:00"
+  },
+  {
+    "domain": "mail.parklanecasino.co.uk",
+    "live_date": "2015-08-12T00:00:00"
+  },
+  {
+    "domain": "parklanecasino.co.uk",
+    "live_date": "2015-08-12T00:00:00"
+  },
+  {
+    "domain": "email1.marylandlivecasino.com",
+    "live_date": "2015-09-09T00:00:00"
+  },
+  {
+    "domain": "reservations.tonkawacasino.com",
+    "live_date": "2015-01-05T00:00:00"
+  },
+  {
+    "domain": "exchange.sacandfoxcasino.org",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "sacandfoxcasino.org",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "gc.casinogames-as.fulltilt.com",
+    "live_date": "2015-05-26T00:00:00"
+  },
+  {
+    "domain": "mail.tmcasino.com",
+    "live_date": "2012-11-29T00:00:00"
+  },
+  {
+    "domain": "casino.fr",
+    "live_date": "2015-06-05T00:00:00"
+  },
+  {
+    "domain": "synxis.coushattacasinoresort.com",
+    "live_date": "2012-12-07T00:00:00"
+  },
+  {
+    "domain": "email.aceplaycasino.com",
+    "live_date": "2015-11-25T00:00:00"
+  },
+  {
+    "domain": "autodiscover.goldcountrycasino.com",
+    "live_date": "2012-11-08T00:00:00"
+  },
+  {
+    "domain": "mail.goldcountrycasino.com",
+    "live_date": "2012-11-08T00:00:00"
+  },
+  {
+    "domain": "webmail.goldcountrycasino.com",
+    "live_date": "2012-11-08T00:00:00"
+  },
+  {
+    "domain": "login.it.casino.com",
+    "live_date": "2014-11-20T00:00:00"
+  },
+  {
+    "domain": "stat.lesacasino.com",
+    "live_date": "2015-03-02T00:00:00"
+  },
+  {
+    "domain": "casinochoice.co.uk",
+    "live_date": "2017-09-06T00:00:00"
+  },
+  {
+    "domain": "queen-casino.com",
+    "live_date": "2017-09-06T00:00:00"
+  },
+  {
+    "domain": "queenbetcasino.pro",
+    "live_date": "2017-09-06T00:00:00"
+  },
+  {
+    "domain": "anoncasino.com",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "btccasino.io",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "casinovalas.com",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "doriscasino.com",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "lynxcasino.com",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "tigercasino.in",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "tigercasino.io",
+    "live_date": "2017-09-06T05:42:00"
+  },
+  {
+    "domain": "cashinstallmentloans.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "www.cashinstallmentloans.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "cpanel.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "mail.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "webdisk.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "webmail.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "www.casino---elegance.com",
+    "live_date": "2017-08-31T00:00:00"
+  },
+  {
+    "domain": "casinodeposit.codes",
+    "live_date": "2017-09-04T00:00:00"
+  },
+  {
+    "domain": "silveroakcasinodepositbonus.com",
+    "live_date": "2017-09-04T00:00:00"
+  },
+  {
+    "domain": "casinos-vip.com",
+    "live_date": "2017-08-29T00:00:00"
+  },
+  {
+    "domain": "online-casinos-texas-holdem-game.info",
+    "live_date": "2017-08-29T00:00:00"
+  },
+  {
+    "domain": "uncommoncasino.com",
+    "live_date": "2017-08-28T00:00:00"
+  },
+  {
+    "domain": "providencecryptocasino.com",
+    "live_date": "2017-08-27T12:20:00"
+  },
+  {
+    "domain": "www.providencecryptocasino.com",
+    "live_date": "2017-08-27T12:20:00"
+  },
+  {
+    "domain": "casinojasont0q.info",
+    "live_date": "2017-08-24T00:00:00"
+  },
+  {
+    "domain": "parhaatcasinoguide.com",
+    "live_date": "2017-08-20T00:00:00"
+  },
+  {
+    "domain": "topcanadiancasinolist.com",
+    "live_date": "2017-08-20T00:00:00"
+  },
+  {
+    "domain": "vins.geantcasino.fr",
+    "live_date": "2017-08-14T00:00:00"
+  },
+  {
+    "domain": "dicecitycasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "prospecthallcasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "spinlantiscasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "www.dicecitycasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "www.prospecthallcasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "www.spinlantiscasino.com",
+    "live_date": "2017-08-08T20:39:26"
+  },
+  {
+    "domain": "paracasino.com",
+    "live_date": "2017-08-07T07:51:00"
+  },
+  {
+    "domain": "www.paracasino.com",
+    "live_date": "2017-08-07T07:51:00"
+  },
+  {
+    "domain": "88foxcasino.com",
+    "live_date": "2017-08-06T00:00:00"
+  },
+  {
+    "domain": "finlandiacasino.com",
+    "live_date": "2017-08-06T00:00:00"
+  },
+  {
+    "domain": "vipcasino.jp",
+    "live_date": "2017-08-06T00:00:00"
+  },
+  {
+    "domain": "mammothcasino.com",
+    "live_date": "2017-08-06T04:27:00"
+  },
+  {
+    "domain": "www.mammothcasino.com",
+    "live_date": "2017-08-06T04:27:00"
+  },
+  {
+    "domain": "billionaire-casino.com",
+    "live_date": "2017-07-31T11:47:00"
+  },
+  {
+    "domain": "hittacasino.albinlang.com",
+    "live_date": "2017-07-28T01:03:00"
+  },
+  {
+    "domain": "www.hittacasino.albinlang.com",
+    "live_date": "2017-07-28T01:03:00"
+  },
+  {
+    "domain": "casino-night--mo-1.iubh-scr.com",
+    "live_date": "2017-07-27T10:39:00"
+  },
+  {
+    "domain": "www.casino-night--mo-1.iubh-scr.com",
+    "live_date": "2017-07-27T10:39:00"
+  },
+  {
+    "domain": "autodiscover.livecasino.casino",
+    "live_date": "2017-07-19T13:30:00"
+  },
+  {
+    "domain": "livecasino.casino",
+    "live_date": "2017-07-19T13:30:00"
+  },
+  {
+    "domain": "mail.livecasino.casino",
+    "live_date": "2017-07-19T13:30:00"
+  },
+  {
+    "domain": "webdisk.livecasino.casino",
+    "live_date": "2017-07-19T13:30:00"
+  },
+  {
+    "domain": "www.livecasino.casino",
+    "live_date": "2017-07-19T13:30:00"
+  },
+  {
+    "domain": "24opencasino2.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24open-casino.club",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24opencasino.club",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24open-casino.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24opencasino.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24opencasino.net",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24open-casino.su",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "24opencasino.su",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24opencasino2.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24open-casino.club",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24opencasino.club",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24open-casino.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24opencasino.com",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24opencasino.net",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24open-casino.su",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "www.24opencasino.su",
+    "live_date": "2017-07-16T22:32:00"
+  },
+  {
+    "domain": "autodiscover.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "casino---treasure.bigbrothergovernment.org",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "cpanel.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "mail.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "webdisk.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "webmail.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "www.casino---treasure.bigbrothergovernment.org",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "www.casino---treasure.com",
+    "live_date": "2017-07-09T03:58:00"
+  },
+  {
+    "domain": "uzmancasino.com",
+    "live_date": "2017-07-05T00:00:00"
+  },
+  {
+    "domain": "canli-casino24.com",
+    "live_date": "2017-07-03T00:00:00"
+  },
+  {
+    "domain": "turkcecasinositeleri24.com",
+    "live_date": "2017-07-03T00:00:00"
+  },
+  {
+    "domain": "casinofreegames.directory",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "empcasino.com",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "slotsofvegascasinodepositcom.com",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "canlicasino.tv",
+    "live_date": "2017-06-23T00:00:00"
+  },
+  {
+    "domain": "tumcasinobonuslari.com",
+    "live_date": "2017-06-23T00:00:00"
+  },
+  {
+    "domain": "casinoedem.casino",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "casinoedem.online",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "casinogusar.casino",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "casinogusar.ru",
+    "live_date": "2017-06-22T00:00:00"
+  },
+  {
+    "domain": "10bitcoincasinos.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "amocasino.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino1.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino2.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino3.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino4.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino6.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino7.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "dasistcasino.net",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "deutschebitcoincasinos.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "eldoradocasino.net",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "rabbitcasino.com",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "ttrcasino12.su",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "ttrcasino6.su",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "ttrcasino9.su",
+    "live_date": "2017-06-21T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "cpanel.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "mail.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "webdisk.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "webmail.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "www.casino--deposit.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "bonusutaninsattningcasino.com",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "bovadacasinodeposit.com",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "nodepositbonuscasino.codes",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "ukcasinosnodeposit.com",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "doyancasino88.com",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "doyancasino.com",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "onlinecasino.reviews",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "usacasinos.review",
+    "live_date": "2017-06-20T00:00:00"
+  },
+  {
+    "domain": "scr888casino.casino",
+    "live_date": "2017-06-19T00:00:00"
+  },
+  {
+    "domain": "sscasino.cc",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "sscasino.online",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "sslcasino9.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "sslcasino.online",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "superslotscasino.online",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "bitcoingrandcasino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "canadianbitcoincasinos.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "joocasino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "kingbillycasino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "konungcasino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "netentbitcoincasinos.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "princess-casino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "trustedbitcoincasino.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "ttrcasino13.su",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "ttrcasino14.su",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "ttrcasino4.su",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "ttrcasino8.su",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "ttrcasinoaff.com",
+    "live_date": "2017-06-18T00:00:00"
+  },
+  {
+    "domain": "casinoitu.net",
+    "live_date": "2017-06-19T00:00:00"
+  },
+  {
+    "domain": "itucasino.net",
+    "live_date": "2017-06-19T00:00:00"
+  },
+  {
+    "domain": "rejekicasino.info",
+    "live_date": "2017-06-19T00:00:00"
+  },
+  {
+    "domain": "cpanel.texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "mail.texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "texas-holdem-poker-casino.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webdisk.texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webmail.texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.texas-holdem-poker-casino.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.texas-holdem-poker-casino.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "casino-4me.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "casinos-ca.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "cpanel.casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "cpanel.casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "cpanel.gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "gamescasino.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "mail.casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "mail.casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "mail.gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webdisk.casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webdisk.casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webdisk.gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webmail.casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webmail.casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "webmail.gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.casino-4me.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.casino-4me.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.casinos-ca.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.casinos-ca.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.gamescasino.e-poker--games.com",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "www.gamescasino.info",
+    "live_date": "2017-06-16T22:13:00"
+  },
+  {
+    "domain": "casinoreporter.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "cpanel.casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "i-play-casino.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "mail.casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "onlinecasinogamblingonline.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "webdisk.casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "webmail.casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "www.casinoreporter.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "www.casinoreporter.info",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "www.i-play-casino.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "www.onlinecasinogamblingonline.e-poker--games.com",
+    "live_date": "2017-06-16T22:12:00"
+  },
+  {
+    "domain": "canlicasino.info",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "canlicasino.live",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "de-casino.online",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "onlinehomecasino.com",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "tumcasino.net",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "casinoshambala.com",
+    "live_date": "2017-06-16T00:00:00"
+  },
+  {
+    "domain": "mesgaranties.banque-casino.fr",
+    "live_date": "2016-11-30T00:00:00"
+  },
+  {
+    "domain": "www.mesgaranties.banque-casino.fr",
+    "live_date": "2016-11-30T00:00:00"
+  },
+  {
+    "domain": "bitcoincasino.us",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "casinolux.club",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "casinoroyal.one",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "dasistcasino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "goldenstar-casino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "lokicasino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "lux-casino.club",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "mbitcasino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "royalbitcasino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "surfcasino.com",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "ttrcasino2.su",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "vienna-casino.net",
+    "live_date": "2017-06-15T00:00:00"
+  },
+  {
+    "domain": "casinobonusar24h.e-poker--games.com",
+    "live_date": "2017-06-14T22:27:00"
+  },
+  {
+    "domain": "video-poker-online-casinos.e-poker--games.com",
+    "live_date": "2017-06-14T22:27:00"
+  },
+  {
+    "domain": "www.casinobonusar24h.e-poker--games.com",
+    "live_date": "2017-06-14T22:27:00"
+  },
+  {
+    "domain": "www.video-poker-online-casinos.e-poker--games.com",
+    "live_date": "2017-06-14T22:27:00"
+  },
+  {
+    "domain": "autodiscover.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "cpanel.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "mail.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "webdisk.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "webmail.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "www.casino--online.org",
+    "live_date": "2017-06-12T08:46:00"
+  },
+  {
+    "domain": "casino-jack.com",
+    "live_date": "2017-06-11T00:00:00"
+  },
+  {
+    "domain": "casino-ra.com",
+    "live_date": "2017-06-11T00:00:00"
+  },
+  {
+    "domain": "casinorating.su",
+    "live_date": "2017-06-11T00:00:00"
+  },
+  {
+    "domain": "oreanda-casino.com",
+    "live_date": "2017-06-11T00:00:00"
+  },
+  {
+    "domain": "ra-casino.com",
+    "live_date": "2017-06-11T00:00:00"
+  },
+  {
+    "domain": "77onlinecasinos.com",
+    "live_date": "2017-06-10T00:00:00"
+  },
+  {
+    "domain": "casinosaustralia.online",
+    "live_date": "2017-06-10T00:00:00"
+  },
+  {
+    "domain": "casino-jack.vip",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "casinooreanda.club",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "casino-ra.vip",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "newelencasino.com",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "oreandacasino.com",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "videocasinoslot.club",
+    "live_date": "2017-06-09T00:00:00"
+  },
+  {
+    "domain": "dundercasino.nl",
+    "live_date": "2017-06-07T00:00:00"
+  },
+  {
+    "domain": "casinorealnyedengi.com",
+    "live_date": "2017-05-31T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casino--blackjack.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "casino--blackjack.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "casinoblackjack.onlinejackpot.org",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "mail.casino--blackjack.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "webdisk.casino--blackjack.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "www.casino--blackjack.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "www.casinoblackjack.onlinejackpot.org",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "piercesnorthsidemarket.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "www.piercesnorthsidemarket.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "www.xavierschool.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "xavierschool.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "nownextdance.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "www.nownextdance.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "thepupillagepages.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "www.thepupillagepages.casino---elegance.com",
+    "live_date": "2017-05-20T00:00:00"
+  },
+  {
+    "domain": "mail.top-free-casinos.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "mail.vinnandeonlinecasino.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "top-free-casinos.e-poker--games.com",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "top-free-casinos.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "vinnandeonlinecasino.e-poker--games.com",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "vinnandeonlinecasino.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "www.top-free-casinos.e-poker--games.com",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "www.top-free-casinos.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "www.vinnandeonlinecasino.e-poker--games.com",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "www.vinnandeonlinecasino.info",
+    "live_date": "2017-05-18T22:05:00"
+  },
+  {
+    "domain": "anadolucasino1.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "tumcasino.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "tumcasino.eu",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "tumcasinoforum.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "tumcasino.info",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "turkceonlinecasinolar.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "canli-casino.biz",
+    "live_date": "2017-05-14T00:00:00"
+  },
+  {
+    "domain": "anadolucasinogiris.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "sky-vegas-casino.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "androidbonuscasino.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "australiancasinomobile.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "australiancasino.online",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "bonuscasinosenzadeposito.eu",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "canadiancasino.online",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "casinobonusmobile.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "casinos-iphone.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "coolcatcasinodepositbonus.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "coolcatcasinodeposit.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "iphonebonuscasino.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "oesterreichischeonlinecasino.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "poundfreemobilecasino.co.uk",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "ukcasinosmobile.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "ukcasinosnosepositbonus.co.uk",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "usamobilecasinos.com",
+    "live_date": "2017-05-13T00:00:00"
+  },
+  {
+    "domain": "autodiscover.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "cpanel.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "live-casino-en-ligne.baccara.bet",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "mail.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "webdisk.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "webmail.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "www.live-casino-en-ligne.baccara.bet",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "www.live-casino-en-ligne.com",
+    "live_date": "2017-05-12T18:29:00"
+  },
+  {
+    "domain": "canli-casino.in",
+    "live_date": "2017-05-10T00:00:00"
+  },
+  {
+    "domain": "canli-casino.us",
+    "live_date": "2017-05-10T00:00:00"
+  },
+  {
+    "domain": "ttrcasino10.su",
+    "live_date": "2017-05-10T00:00:00"
+  },
+  {
+    "domain": "ttrcasino11.su",
+    "live_date": "2017-05-10T00:00:00"
+  },
+  {
+    "domain": "7bitcasino.com",
+    "live_date": "2017-05-01T00:00:00"
+  },
+  {
+    "domain": "lagrandevie-casino.lagrandevie.ro",
+    "live_date": "2017-04-28T00:00:00"
+  },
+  {
+    "domain": "www.lagrandevie-casino.lagrandevie.ro",
+    "live_date": "2017-04-28T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "cpanel.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "mail.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "webdisk.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "webmail.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "www.casino---lux.com",
+    "live_date": "2017-04-28T04:18:00"
+  },
+  {
+    "domain": "freecasinogames.free--casino--games.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "freecasinogames.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "mail.freecasinogames.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "webdisk.freecasinogames.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "www.freecasinogames.free--casino--games.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "www.freecasinogames.ws",
+    "live_date": "2017-04-25T00:00:00"
+  },
+  {
+    "domain": "bonosmejorescasinos.com",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "casino-spielen.co",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "meilleurscasinosbonus.com",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "playcasino24.de",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "tumcasino1.com",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "tumcasino.bet",
+    "live_date": "2017-04-20T00:00:00"
+  },
+  {
+    "domain": "cpanel.i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "mail.i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "webdisk.i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "webmail.i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "www.i-play-casino.com",
+    "live_date": "2017-04-13T22:35:00"
+  },
+  {
+    "domain": "wunderinocasino.se",
+    "live_date": "2017-04-07T00:00:00"
+  },
+  {
+    "domain": "xn--canlcasinositeleri-h0c.com",
+    "live_date": "2017-03-31T00:00:00"
+  },
+  {
+    "domain": "casinounique.com",
+    "live_date": "2017-03-30T00:00:00"
+  },
+  {
+    "domain": "bovadacasinodepositbonus.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "casinosenzadeposito.online",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "oesterreichischeonlinecasinos.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "poundfreecasino.co.uk",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "ukcasinomobile.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "canadamobilecasinos.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "casinosmobileaustralia.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "mobilecasino.codes",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "mobilecasinoscanada.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "netentcasinomobile.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "netentmobilecasinos.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "ukcasinosms.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "usacasinofriendly.com",
+    "live_date": "2017-03-29T00:00:00"
+  },
+  {
+    "domain": "casino--betting.com",
+    "live_date": "2017-03-18T00:00:00"
+  },
+  {
+    "domain": "ritzclub-casino.co.uk",
+    "live_date": "2017-03-18T00:00:00"
+  },
+  {
+    "domain": "uk-internet-casinos-guide.co.uk",
+    "live_date": "2017-03-18T00:00:00"
+  },
+  {
+    "domain": "andcasino.net",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "casino2bonus.com",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "casinobonus2.com",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "casinobonus.pub",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "onlinecasino3.com",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "reviewcasino.org",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "us-casinos.com",
+    "live_date": "2017-03-03T00:00:00"
+  },
+  {
+    "domain": "banque.banque-casino.fr",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "www.banque.banque-casino.fr",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "mail.riverrockcasino.com",
+    "live_date": "2017-03-11T10:03:00"
+  },
+  {
+    "domain": "riverrockcasino.com",
+    "live_date": "2017-03-11T10:03:00"
+  },
+  {
+    "domain": "www.riverrockcasino.com",
+    "live_date": "2017-03-11T10:03:00"
+  },
+  {
+    "domain": "casino-agent.com",
+    "live_date": "2017-03-02T00:00:00"
+  },
+  {
+    "domain": "exhtcas01.valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "exhtcas02.valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "webmail.valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "www.valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "newcasinobeta.com",
+    "live_date": "2017-02-24T00:00:00"
+  },
+  {
+    "domain": "bonusonlinecasinogt1.club",
+    "live_date": "2017-02-17T00:00:00"
+  },
+  {
+    "domain": "casinosapps.eu",
+    "live_date": "2017-02-14T00:00:00"
+  },
+  {
+    "domain": "reservations.valleyviewcasino.com",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "ttrcasino5.su",
+    "live_date": "2017-02-10T00:00:00"
+  },
+  {
+    "domain": "luxorcasinobonuscodes2013.xyz",
+    "live_date": "2017-01-27T00:00:00"
+  },
+  {
+    "domain": "agencasinoonline.link",
+    "live_date": "2017-01-25T00:00:00"
+  },
+  {
+    "domain": "grand7casino.com",
+    "live_date": "2016-11-14T00:00:00"
+  },
+  {
+    "domain": "mail.grand7casino.com",
+    "live_date": "2016-11-14T00:00:00"
+  },
+  {
+    "domain": "www.grand7casino.com",
+    "live_date": "2016-11-14T00:00:00"
+  },
+  {
+    "domain": "shambalacasino.net",
+    "live_date": "2016-12-14T00:00:00"
+  },
+  {
+    "domain": "www.geantcasino.fr",
+    "live_date": "2016-12-22T00:00:00"
+  },
+  {
+    "domain": "ttrcasino3.su",
+    "live_date": "2016-12-21T00:00:00"
+  },
+  {
+    "domain": "grandsevencasino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grandsevencasino.com",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grandsevencasinocom.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grandsevencasino.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "mail.grandsevencasino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "mail.grandsevencasino.com",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasino.com",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasinocom.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasino.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grand7casino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grand7casino.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grand7casino.net",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grandsevencasino.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "grandsevencasinoin.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "mail.grand7casino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "mail.grand7casino.net",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "mail.grandsevencasino.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grand7casino.co.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grand7casino.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grand7casino.net",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasino.in",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "www.grandsevencasinoin.grand7.casino",
+    "live_date": "2016-12-22T08:32:00"
+  },
+  {
+    "domain": "trueonlinecasino.xyz",
+    "live_date": "2016-12-15T00:00:00"
+  },
+  {
+    "domain": "hfmsec.groupe-casino.fr",
+    "live_date": "2016-02-08T15:00:29"
+  },
+  {
+    "domain": "paragoncasinoresort.com",
+    "live_date": "2016-12-09T00:00:00"
+  },
+  {
+    "domain": "www.wyandottecasinos.com",
+    "live_date": "2016-11-29T00:00:00"
+  },
+  {
+    "domain": "wyandottecasinos.com",
+    "live_date": "2016-11-29T00:00:00"
+  },
+  {
+    "domain": "xocasino.club",
+    "live_date": "2016-12-05T00:00:00"
+  },
+  {
+    "domain": "joincasinonow3.com",
+    "live_date": "2016-11-28T00:00:00"
+  },
+  {
+    "domain": "www-rec.mescoursescasino.fr",
+    "live_date": "2016-10-24T00:00:00"
+  },
+  {
+    "domain": "www.casino-f\\303\\274ssen.de",
+    "live_date": "2016-11-21T00:00:00"
+  },
+  {
+    "domain": "www.xn--casino-fssen-klb.de",
+    "live_date": "2016-11-21T00:00:00"
+  },
+  {
+    "domain": "xn--casino-fssen-klb.de",
+    "live_date": "2016-11-21T00:00:00"
+  },
+  {
+    "domain": "monmarche.geantcasino.fr",
+    "live_date": "2016-09-29T00:00:00"
+  },
+  {
+    "domain": "jouets.supercasino.fr",
+    "live_date": "2016-09-26T00:00:00"
+  },
+  {
+    "domain": "casinobonussen.casino",
+    "live_date": "2016-10-19T00:00:00"
+  },
+  {
+    "domain": "www.casinobonussen.casino",
+    "live_date": "2016-10-19T00:00:00"
+  },
+  {
+    "domain": "boombetcasino.com",
+    "live_date": "2016-10-19T10:06:00"
+  },
+  {
+    "domain": "www.boombetcasino.com",
+    "live_date": "2016-10-19T10:06:00"
+  },
+  {
+    "domain": "m.boombetcasino.com",
+    "live_date": "2016-10-18T13:09:00"
+  },
+  {
+    "domain": "employment.mountairycasino.com",
+    "live_date": "2016-10-08T06:27:14"
+  },
+  {
+    "domain": "bhexchange.blackhawkcasino.org",
+    "live_date": "2015-12-08T00:00:00"
+  },
+  {
+    "domain": "blackhawkcasino.org",
+    "live_date": "2015-12-08T00:00:00"
+  },
+  {
+    "domain": "autodiscover.redearthcasino.com",
+    "live_date": "2016-09-16T00:00:00"
+  },
+  {
+    "domain": "mail.redearthcasino.com",
+    "live_date": "2016-09-16T00:00:00"
+  },
+  {
+    "domain": "webmail.redearthcasino.com",
+    "live_date": "2016-09-16T00:00:00"
+  },
+  {
+    "domain": "www.cqmail.casinoqueen.com",
+    "live_date": "2016-02-25T22:53:04"
+  },
+  {
+    "domain": "casinodelsolresort.com",
+    "live_date": "2014-09-26T00:00:00"
+  },
+  {
+    "domain": "www.portal.casinoqueen.com",
+    "live_date": "2016-07-21T19:29:44"
+  },
+  {
+    "domain": "www.globalsourcing.groupe-casino.fr",
+    "live_date": "2016-02-22T22:58:21"
+  },
+  {
+    "domain": "silvertoncasino.com",
+    "live_date": "2016-04-18T00:00:00"
+  },
+  {
+    "domain": "autodiscover.royalbeachcasino.net",
+    "live_date": "2014-05-20T00:00:00"
+  },
+  {
+    "domain": "mail.royalresortcasino.com",
+    "live_date": "2014-05-20T00:00:00"
+  },
+  {
+    "domain": "talkingstickcasino.com",
+    "live_date": "2014-05-13T00:00:00"
+  },
+  {
+    "domain": "autodiscover.goldenacorncasino.com",
+    "live_date": "2014-09-16T00:00:00"
+  },
+  {
+    "domain": "mail.goldenacorncasino.com",
+    "live_date": "2014-09-16T00:00:00"
+  },
+  {
+    "domain": "webmail.goldenacorncasino.com",
+    "live_date": "2014-09-16T00:00:00"
+  },
+  {
+    "domain": "autodiscover.winrivercasino.com",
+    "live_date": "2015-09-08T00:00:00"
+  },
+  {
+    "domain": "mail.winrivercasino.com",
+    "live_date": "2015-09-08T00:00:00"
+  },
+  {
+    "domain": "mesassurances.banque-casino.fr",
+    "live_date": "2016-05-31T00:00:00"
+  },
+  {
+    "domain": "www.mesassurances.banque-casino.fr",
+    "live_date": "2016-05-31T00:00:00"
+  },
+  {
+    "domain": "suivi.banque-casino.fr",
+    "live_date": "2016-08-30T00:00:00"
+  },
+  {
+    "domain": "autodiscover.dccasino.casino-zollverein.local",
+    "live_date": "2013-02-18T11:28:50"
+  },
+  {
+    "domain": "dccasino.casino-zollvere",
+    "live_date": "2013-02-18T11:28:50"
+  },
+  {
+    "domain": "dccasino.casino-zollverein.local",
+    "live_date": "2013-02-18T11:28:50"
+  },
+  {
+    "domain": "email.casino-zollverein.de",
+    "live_date": "2013-02-18T11:28:50"
+  },
+  {
+    "domain": "www.email.casino-zollverein.de",
+    "live_date": "2013-02-18T11:28:50"
+  },
+  {
+    "domain": "www.casinoexpress.fr",
+    "live_date": "2013-03-01T15:01:22"
+  },
+  {
+    "domain": "mdm.fallsviewcasinoresort.com",
+    "live_date": "2013-01-17T00:00:00"
+  },
+  {
+    "domain": "www.mdm.fallsviewcasinoresort.com",
+    "live_date": "2013-01-17T00:00:00"
+  },
+  {
+    "domain": "remote.casino-zollverein.de",
+    "live_date": "2013-02-18T22:46:30"
+  },
+  {
+    "domain": "mail.sandfcasino.com",
+    "live_date": "2012-11-15T00:00:00"
+  },
+  {
+    "domain": "aweis.casinoaz.com",
+    "live_date": "2012-12-21T00:00:00"
+  },
+  {
+    "domain": "svraweis.casinoaz.local",
+    "live_date": "2012-12-21T00:00:00"
+  },
+  {
+    "domain": "webmail.desertdiamondcasino.com",
+    "live_date": "2012-12-19T00:00:00"
+  },
+  {
+    "domain": "cashier.casino.com",
+    "live_date": "2014-04-08T00:00:00"
+  },
+  {
+    "domain": "autodiscover.capitol-casino.com",
+    "live_date": "2012-10-03T00:00:00"
+  },
+  {
+    "domain": "capitol-casino.com",
+    "live_date": "2012-10-03T00:00:00"
+  },
+  {
+    "domain": "mail.capitol-casino.com",
+    "live_date": "2012-10-03T00:00:00"
+  },
+  {
+    "domain": "mailserver.capitolcasino.local",
+    "live_date": "2012-10-03T00:00:00"
+  },
+  {
+    "domain": "it14.casino.com",
+    "live_date": "2012-12-04T00:00:00"
+  },
+  {
+    "domain": "it2.lesacasino.com",
+    "live_date": "2013-02-13T00:00:00"
+  },
+  {
+    "domain": "it11.casino.com",
+    "live_date": "2012-09-13T00:00:00"
+  },
+  {
+    "domain": "ereq.ticasino.com",
+    "live_date": "2011-12-21T00:00:00"
+  },
+  {
+    "domain": "games.casino.com",
+    "live_date": "2014-03-14T00:00:00"
+  },
+  {
+    "domain": "vpn.greektowncasino.com",
+    "live_date": "2012-09-14T00:00:00"
+  },
+  {
+    "domain": "autodiscover.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "edge.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "mail.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "ti-exchange.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "ti-lcs2007.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "ti-mail.ticasino.com",
+    "live_date": "2011-01-12T00:00:00"
+  },
+  {
+    "domain": "redhawkcasino.com",
+    "live_date": "2012-03-19T00:00:00"
+  },
+  {
+    "domain": "golfing.coushattacasinoresort.com",
+    "live_date": "2011-07-05T00:00:00"
+  },
+  {
+    "domain": "casino de juego gran madrid s.a.",
+    "live_date": "2011-03-04T00:00:00"
+  },
+  {
+    "domain": "casinogranmadrid.es",
+    "live_date": "2011-03-04T00:00:00"
+  },
+  {
+    "domain": "cashier2.casino.com",
+    "live_date": "2012-01-10T00:00:00"
+  },
+  {
+    "domain": "sslvpn.casinoaz.com",
+    "live_date": "2012-08-22T00:00:00"
+  },
+  {
+    "domain": "api.casinorama.com",
+    "live_date": "2012-10-11T00:00:00"
+  },
+  {
+    "domain": "casino rama inc.",
+    "live_date": "2012-10-11T00:00:00"
+  },
+  {
+    "domain": "mail.casinorama.com",
+    "live_date": "2012-10-11T00:00:00"
+  },
+  {
+    "domain": "casino s.p.a.",
+    "live_date": "2011-03-11T00:00:00"
+  },
+  {
+    "domain": "mail.casinosanremo.it",
+    "live_date": "2011-03-11T00:00:00"
+  },
+  {
+    "domain": "plc.casino.com",
+    "live_date": "2012-02-06T00:00:00"
+  },
+  {
+    "domain": "tradacasino.com",
+    "live_date": "2011-11-08T13:23:26"
+  },
+  {
+    "domain": "www.tradacasino.com",
+    "live_date": "2011-11-08T13:23:26"
+  },
+  {
+    "domain": "team.sugarhousecasino.com",
+    "live_date": "2011-01-19T00:00:00"
+  },
+  {
+    "domain": "secure.vfcasino.com",
+    "live_date": "2011-11-21T00:00:00"
+  },
+  {
+    "domain": "casinoalsharq.com",
+    "live_date": "2010-12-30T00:00:00"
+  },
+  {
+    "domain": "www.casinoalsharq.com",
+    "live_date": "2010-12-30T00:00:00"
+  },
+  {
+    "domain": "casinogranmadridtv.es",
+    "live_date": "2012-09-10T00:00:00"
+  },
+  {
+    "domain": "exmbx01v.winrivercasino.com",
+    "live_date": "2012-07-12T00:00:00"
+  },
+  {
+    "domain": "webmail.winrivercasino.com",
+    "live_date": "2012-07-12T00:00:00"
+  },
+  {
+    "domain": "cashier1.casino.com",
+    "live_date": "2011-01-17T00:00:00"
+  },
+  {
+    "domain": "southpointcasino.com",
+    "live_date": "2010-09-28T00:00:00"
+  },
+  {
+    "domain": "fs42.casinorama.com",
+    "live_date": "2011-10-31T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casinoaz.local",
+    "live_date": "2011-04-21T00:00:00"
+  },
+  {
+    "domain": "owa.casinoaz.com",
+    "live_date": "2011-04-21T00:00:00"
+  },
+  {
+    "domain": "owapool.casinoaz.local",
+    "live_date": "2011-04-21T00:00:00"
+  },
+  {
+    "domain": "aventail.groupe-casino.fr",
+    "live_date": "2011-09-15T00:00:00"
+  },
+  {
+    "domain": "www.casino-barcelona.com",
+    "live_date": "2011-07-08T00:00:00"
+  },
+  {
+    "domain": "direct.mescoursescasino.fr",
+    "live_date": "2011-08-18T00:00:00"
+  },
+  {
+    "domain": "doxxcasino.com",
+    "live_date": "2011-06-12T00:00:00"
+  },
+  {
+    "domain": "mailsrv.hustlercasinola.com",
+    "live_date": "2009-01-28T00:00:00"
+  },
+  {
+    "domain": "www.lesacasino.com",
+    "live_date": "2012-03-09T00:00:00"
+  },
+  {
+    "domain": "tlcmail.tlccasinos.com",
+    "live_date": "2013-01-17T00:00:00"
+  },
+  {
+    "domain": "casinocontrols.net",
+    "live_date": "2012-10-14T09:32:29"
+  },
+  {
+    "domain": "new palace casino llc.",
+    "live_date": "2011-10-14T00:00:00"
+  },
+  {
+    "domain": "palhms.palacecasinoresort.com",
+    "live_date": "2011-10-14T00:00:00"
+  },
+  {
+    "domain": "it1.lesacasino.com",
+    "live_date": "2012-10-15T00:00:00"
+  },
+  {
+    "domain": "mail.islandviewcasino.com",
+    "live_date": "2009-08-10T00:00:00"
+  },
+  {
+    "domain": "723 s. casino center blvd. #2",
+    "live_date": "2010-11-19T00:00:00"
+  },
+  {
+    "domain": "fortunevalleycasino.com",
+    "live_date": "2011-07-22T00:00:00"
+  },
+  {
+    "domain": "casino rodos s.a.",
+    "live_date": "2010-09-07T00:00:00"
+  },
+  {
+    "domain": "www.casinorodos.gr",
+    "live_date": "2010-09-07T00:00:00"
+  },
+  {
+    "domain": "www.quapawcasino.com",
+    "live_date": "2010-11-17T00:00:00"
+  },
+  {
+    "domain": "winrivercasino.com",
+    "live_date": "2011-09-07T00:00:00"
+  },
+  {
+    "domain": "reservations.islandviewcasino.com",
+    "live_date": "2009-08-19T00:00:00"
+  },
+  {
+    "domain": "it3.casino.com",
+    "live_date": "2010-05-06T00:00:00"
+  },
+  {
+    "domain": "centralreport.groupe-casino.fr",
+    "live_date": "2012-06-28T00:00:00"
+  },
+  {
+    "domain": "swinomishcasino.com",
+    "live_date": "2010-11-29T00:00:00"
+  },
+  {
+    "domain": "www1.casino.com",
+    "live_date": "2011-08-17T00:00:00"
+  },
+  {
+    "domain": "casiam.groupe-casino.fr",
+    "live_date": "2011-05-31T00:00:00"
+  },
+  {
+    "domain": "securelink.downstreamcasino.com",
+    "live_date": "2011-04-29T00:00:00"
+  },
+  {
+    "domain": "playersclub.cannerycasinos.com",
+    "live_date": "2011-01-14T00:00:00"
+  },
+  {
+    "domain": "goldencasino.com.pa",
+    "live_date": "2012-07-07T00:00:00"
+  },
+  {
+    "domain": "test.poker.hollandcasino.nl",
+    "live_date": "2012-05-15T00:00:00"
+  },
+  {
+    "domain": "2nd floor, the old casino.",
+    "live_date": "2011-09-13T00:00:00"
+  },
+  {
+    "domain": "casino de juego gran madrid s. a.",
+    "live_date": "2011-05-12T00:00:00"
+  },
+  {
+    "domain": "webmail.casinogm.es",
+    "live_date": "2011-05-12T00:00:00"
+  },
+  {
+    "domain": "it6.casino.com",
+    "live_date": "2011-04-08T00:00:00"
+  },
+  {
+    "domain": "casino claro ltd.",
+    "live_date": "2010-06-15T00:00:00"
+  },
+  {
+    "domain": "secure.casinolasal.com",
+    "live_date": "2010-06-15T00:00:00"
+  },
+  {
+    "domain": "autodiscover.mohawkcasino.com",
+    "live_date": "2011-05-30T21:37:35"
+  },
+  {
+    "domain": "webmail.mohawkcasino.com",
+    "live_date": "2011-05-30T21:37:35"
+  },
+  {
+    "domain": "webmail.silverreefcasino.com",
+    "live_date": "2011-04-12T00:00:00"
+  },
+  {
+    "domain": "www.webmail.silverreefcasino.com",
+    "live_date": "2011-04-12T00:00:00"
+  },
+  {
+    "domain": "it10.casino.com",
+    "live_date": "2012-04-29T00:00:00"
+  },
+  {
+    "domain": "it4.casino.com",
+    "live_date": "2010-10-13T00:00:00"
+  },
+  {
+    "domain": "umts.lesacasino.com",
+    "live_date": "2012-05-23T00:00:00"
+  },
+  {
+    "domain": "gran casino costa brava, s.l",
+    "live_date": "2012-05-14T00:00:00"
+  },
+  {
+    "domain": "king's casino a.s.",
+    "live_date": "2011-09-27T00:00:00"
+  },
+  {
+    "domain": "mail.kingscasino.eu",
+    "live_date": "2011-09-27T00:00:00"
+  },
+  {
+    "domain": "www.mail.kingscasino.eu",
+    "live_date": "2011-09-27T00:00:00"
+  },
+  {
+    "domain": "palacecasinoresort.com",
+    "live_date": "2010-10-22T00:00:00"
+  },
+  {
+    "domain": "www.palacecasinoresort.com",
+    "live_date": "2010-10-22T00:00:00"
+  },
+  {
+    "domain": "it.lesacasino.com",
+    "live_date": "2011-07-12T00:00:00"
+  },
+  {
+    "domain": "assurance.banque-casino.fr",
+    "live_date": "2011-03-23T00:00:00"
+  },
+  {
+    "domain": "https://assurance.banque-casino.fr",
+    "live_date": "2011-03-23T00:00:00"
+  },
+  {
+    "domain": "it12.casino.com",
+    "live_date": "2012-10-09T00:00:00"
+  },
+  {
+    "domain": "www.motorcitycasino.com",
+    "live_date": "2010-03-23T00:00:00"
+  },
+  {
+    "domain": "tlcmail2.tlccasinos.com",
+    "live_date": "2012-01-24T00:00:00"
+  },
+  {
+    "domain": "coronascasino.it",
+    "live_date": "2011-11-18T00:00:00"
+  },
+  {
+    "domain": "casino de la vallee s.p.a.",
+    "live_date": "2011-12-12T00:00:00"
+  },
+  {
+    "domain": "casinosaintvincent.it",
+    "live_date": "2011-12-12T00:00:00"
+  },
+  {
+    "domain": "itsv13.santaysabelresortandcasino.local",
+    "live_date": "2012-05-04T00:00:00"
+  },
+  {
+    "domain": "casinoitalia.it",
+    "live_date": "2011-12-01T00:00:00"
+  },
+  {
+    "domain": "www.themillcasino.com",
+    "live_date": "2012-01-10T20:11:10"
+  },
+  {
+    "domain": "s02.grandcasino.bern",
+    "live_date": "2011-05-16T13:36:59"
+  },
+  {
+    "domain": "careers.ticasino.com",
+    "live_date": "2011-12-21T00:00:00"
+  },
+  {
+    "domain": "chinookwindscasino.com",
+    "live_date": "2012-01-20T00:00:00"
+  },
+  {
+    "domain": "it5.casino.com",
+    "live_date": "2011-02-24T00:00:00"
+  },
+  {
+    "domain": "m.casino.com",
+    "live_date": "2012-02-15T00:00:00"
+  },
+  {
+    "domain": "casinoaccommodations.com",
+    "live_date": "2011-09-20T00:00:00"
+  },
+  {
+    "domain": "www.casinoaccommodations.com",
+    "live_date": "2011-09-20T00:00:00"
+  },
+  {
+    "domain": "agilysys.ticasino.com",
+    "live_date": "2011-12-21T00:00:00"
+  },
+  {
+    "domain": "mail.firstcouncilcasino.net",
+    "live_date": "2011-03-08T00:00:00"
+  },
+  {
+    "domain": "espace-client-secure.banque-casino.fr",
+    "live_date": "2010-12-08T16:25:05"
+  },
+  {
+    "domain": "img.casino.com",
+    "live_date": "2011-11-03T00:00:00"
+  },
+  {
+    "domain": "it7.casino.com",
+    "live_date": "2011-09-02T00:00:00"
+  },
+  {
+    "domain": "it8.casino.com",
+    "live_date": "2011-10-06T00:00:00"
+  },
+  {
+    "domain": "autodiscover.cartercasino.com",
+    "live_date": "2011-11-28T00:00:00"
+  },
+  {
+    "domain": "webmail.cartercasino.com",
+    "live_date": "2011-11-28T00:00:00"
+  },
+  {
+    "domain": "www.royal-flamingo-casino.com",
+    "live_date": "2010-03-30T00:00:00"
+  },
+  {
+    "domain": "it9.casino.com",
+    "live_date": "2012-04-24T00:00:00"
+  },
+  {
+    "domain": "img.lesacasino.com",
+    "live_date": "2012-02-29T00:00:00"
+  },
+  {
+    "domain": "cool casino gaming n.v",
+    "live_date": "2011-04-20T00:00:00"
+  },
+  {
+    "domain": "jouets.geantcasino.fr",
+    "live_date": "2016-09-26T00:00:00"
+  },
+  {
+    "domain": "rainbowcasino.co.uk",
+    "live_date": "2010-01-26T00:00:00"
+  },
+  {
+    "domain": "17casinos.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "17casinos.de",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "24casinos.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "casinotestsieger.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "casinotestsieger.com",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "casinovergleich24.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "casinovergleich24.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "livecasino.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "onlinecasinos24.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "onlinecasinos24.de",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.17casinos.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.17casinos.de",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.24casinos.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.casinotestsieger.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.casinotestsieger.com",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.casinovergleich24.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.casinovergleich24.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.livecasino.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.onlinecasinos24.24onlinecasinos.net",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "www.onlinecasinos24.de",
+    "live_date": "2016-09-27T11:14:00"
+  },
+  {
+    "domain": "reservations.solcasinos.com",
+    "live_date": "2011-05-30T21:36:08"
+  },
+  {
+    "domain": "cmailcas01p.casinosnoqualmie.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "legacy.snocasino.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "mail.casinosnoqualmie.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "mail.snocasino.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "snomail.casinosnoqualmie.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "snomail.snocasino.com",
+    "live_date": "2014-01-11T00:08:38"
+  },
+  {
+    "domain": "securemail.clearwatercasino.com",
+    "live_date": "2009-09-30T19:11:04"
+  },
+  {
+    "domain": "hotel.ticasino.com",
+    "live_date": "2010-01-11T00:00:00"
+  },
+  {
+    "domain": "webmail.clearwatercasino.com",
+    "live_date": "2010-04-28T20:27:38"
+  },
+  {
+    "domain": "cas001.mohawkcasino.com",
+    "live_date": "2009-05-27T21:13:20"
+  },
+  {
+    "domain": "onacasino.com",
+    "live_date": "2010-03-11T00:00:00"
+  },
+  {
+    "domain": "www.onacasino.com",
+    "live_date": "2010-03-11T00:00:00"
+  },
+  {
+    "domain": "reservation.clearwatercasino.com",
+    "live_date": "2009-04-27T00:00:00"
+  },
+  {
+    "domain": "isle of capri casino, inc.",
+    "live_date": "2009-12-16T00:00:00"
+  },
+  {
+    "domain": "isleofcapricasinos.com",
+    "live_date": "2009-12-16T00:00:00"
+  },
+  {
+    "domain": "riversidecasino.net",
+    "live_date": "2010-02-10T00:00:00"
+  },
+  {
+    "domain": "reservations.silvertoncasino.com",
+    "live_date": "2009-05-18T00:00:00"
+  },
+  {
+    "domain": "silverton casino, llc.",
+    "live_date": "2009-05-18T00:00:00"
+  },
+  {
+    "domain": "remote.tulalipcasino.com",
+    "live_date": "2010-04-30T00:00:00"
+  },
+  {
+    "domain": "it2.casino.com",
+    "live_date": "2010-03-22T00:00:00"
+  },
+  {
+    "domain": "secure.casinoaccommodations.com",
+    "live_date": "2009-09-17T00:00:00"
+  },
+  {
+    "domain": "www.secure.casinoaccommodations.com",
+    "live_date": "2009-09-17T00:00:00"
+  },
+  {
+    "domain": "gr.casino.com",
+    "live_date": "2009-09-07T00:00:00"
+  },
+  {
+    "domain": "ro.casino.com",
+    "live_date": "2009-07-29T00:00:00"
+  },
+  {
+    "domain": "no.casino.com",
+    "live_date": "2009-07-29T00:00:00"
+  },
+  {
+    "domain": "ru.casino.com",
+    "live_date": "2009-01-20T00:00:00"
+  },
+  {
+    "domain": "dk.casino.com",
+    "live_date": "2009-01-20T00:00:00"
+  },
+  {
+    "domain": "sv.casino.com",
+    "live_date": "2009-02-10T00:00:00"
+  },
+  {
+    "domain": "nl.casino.com",
+    "live_date": "2009-02-10T00:00:00"
+  },
+  {
+    "domain": "fr.casino.com",
+    "live_date": "2008-10-31T00:00:00"
+  },
+  {
+    "domain": "es.casino.com",
+    "live_date": "2008-10-08T00:00:00"
+  },
+  {
+    "domain": "en.casino.com",
+    "live_date": "2008-10-31T00:00:00"
+  },
+  {
+    "domain": "de.casino.com",
+    "live_date": "2008-10-28T00:00:00"
+  },
+  {
+    "domain": "autodiscover.legendscasino.net",
+    "live_date": "2008-03-21T14:53:47"
+  },
+  {
+    "domain": "ex00.legendscasino.net",
+    "live_date": "2008-03-21T14:53:47"
+  },
+  {
+    "domain": "legendscasino.net",
+    "live_date": "2008-03-21T14:53:47"
+  },
+  {
+    "domain": "mail.legendscasino.net",
+    "live_date": "2008-03-21T14:53:47"
+  },
+  {
+    "domain": "www.casinopierstore.com",
+    "live_date": "2010-02-08T00:00:00"
+  },
+  {
+    "domain": "casinobarcelona.es",
+    "live_date": "2012-06-07T00:00:00"
+  },
+  {
+    "domain": "autodiscover.sacandfoxcasino.org",
+    "live_date": "2013-05-15T00:00:00"
+  },
+  {
+    "domain": "m.sacandfoxcasino.org",
+    "live_date": "2013-05-15T00:00:00"
+  },
+  {
+    "domain": "reservations.southpointcasino.com",
+    "live_date": "2009-04-21T00:00:00"
+  },
+  {
+    "domain": "www.colusacasino.com",
+    "live_date": "2012-12-28T00:00:00"
+  },
+  {
+    "domain": "ows.elcortezhotelcasino.com",
+    "live_date": "2007-03-19T00:00:00"
+  },
+  {
+    "domain": "res.casinoroyalehotel.com",
+    "live_date": "2009-07-20T00:00:00"
+  },
+  {
+    "domain": "sslvpn.silvertoncasino.com",
+    "live_date": "2007-10-19T00:00:00"
+  },
+  {
+    "domain": "webmail.silvertoncasino.com",
+    "live_date": "2007-10-19T00:00:00"
+  },
+  {
+    "domain": "it3.lesacasino.com",
+    "live_date": "2013-10-23T00:00:00"
+  },
+  {
+    "domain": "operahousecasino.co.uk",
+    "live_date": "2009-01-16T00:00:00"
+  },
+  {
+    "domain": "casinoguadalajara.es",
+    "live_date": "2010-12-10T00:00:00"
+  },
+  {
+    "domain": "www.casinoguadalajara.es",
+    "live_date": "2010-12-10T00:00:00"
+  },
+  {
+    "domain": "www.discountcasinogear.com",
+    "live_date": "2005-05-11T00:00:00"
+  },
+  {
+    "domain": "casino de la vallee s.p.a",
+    "live_date": "2010-07-13T00:00:00"
+  },
+  {
+    "domain": "play.casinosaintvincent.it",
+    "live_date": "2010-07-13T00:00:00"
+  },
+  {
+    "domain": "reservation.petitmanoirducasino.ca",
+    "live_date": "2008-04-11T22:04:30"
+  },
+  {
+    "domain": "723 s. casino center blvd., 2nd floor",
+    "live_date": "2009-11-19T00:00:00"
+  },
+  {
+    "domain": "svrwebmail.casinoaz.local",
+    "live_date": "2009-04-30T00:00:00"
+  },
+  {
+    "domain": "casino queen inc.",
+    "live_date": "2013-07-29T19:38:52"
+  },
+  {
+    "domain": "greektowncasino.com",
+    "live_date": "2013-07-22T00:00:00"
+  },
+  {
+    "domain": "lyncdiscover.greektowncasino.com",
+    "live_date": "2013-07-22T00:00:00"
+  },
+  {
+    "domain": "sip.greektowncasino.com",
+    "live_date": "2013-07-22T00:00:00"
+  },
+  {
+    "domain": "webconf.greektowncasino.com",
+    "live_date": "2013-07-22T00:00:00"
+  },
+  {
+    "domain": "it16.casino.com",
+    "live_date": "2013-07-18T00:00:00"
+  },
+  {
+    "domain": "autodiscover.casinonb.ca",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "autodiscover.casinonb.local",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "cnbmtnex01.casinonb.local",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "legacy.casinonb.ca",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "legacy.casinonb.local",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "mail.casinonb.ca",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "webmail.casinonb.ca",
+    "live_date": "2010-04-28T17:42:11"
+  },
+  {
+    "domain": "www.firstroyalcasino.biz",
+    "live_date": "2007-04-20T00:00:00"
+  },
+  {
+    "domain": "www.bibercasino.com",
+    "live_date": "2009-05-26T00:00:00"
+  },
+  {
+    "domain": "assurance.preprod.backoffice.banque-casino.fr",
+    "live_date": "2010-04-19T00:00:00"
+  },
+  {
+    "domain": "www.bigrockcasino.com",
+    "live_date": "2008-12-12T00:00:00"
+  },
+  {
+    "domain": "casinoextreme.com",
+    "live_date": "2010-05-12T00:00:00"
+  },
+  {
+    "domain": "www.casinoextreme.com",
+    "live_date": "2010-05-12T00:00:00"
+  },
+  {
+    "domain": "connect.isleta-casino.com",
+    "live_date": "2010-04-14T00:00:00"
+  },
+  {
+    "domain": "isleta-casino.com",
+    "live_date": "2010-04-14T00:00:00"
+  },
+  {
+    "domain": "reservations.isleta-casino.com",
+    "live_date": "2010-04-14T00:00:00"
+  },
+  {
+    "domain": "euro.casinoextreme.com",
+    "live_date": "2010-05-12T00:00:00"
+  },
+  {
+    "domain": "www.euro.casinoextreme.com",
+    "live_date": "2010-05-12T00:00:00"
+  },
+  {
+    "domain": "casino-deutschland.com",
+    "live_date": "2010-01-05T00:00:00"
+  },
+  {
+    "domain": "www.casino-deutschland.com",
+    "live_date": "2010-01-05T00:00:00"
+  },
+  {
+    "domain": "mail.bluelakecasino.com",
+    "live_date": "2009-08-02T00:00:00"
+  },
+  {
+    "domain": "www.mail.bluelakecasino.com",
+    "live_date": "2009-08-02T00:00:00"
+  },
+  {
+    "domain": "egp.desertdiamondcasino.com",
+    "live_date": "2009-02-19T00:00:00"
+  },
+  {
+    "domain": "casweb.casinostafe.com.ar",
+    "live_date": "2010-09-27T00:00:00"
+  },
+  {
+    "domain": "mail.jacksoncasino.com",
+    "live_date": "2009-06-24T00:00:00"
+  },
+  {
+    "domain": "store.islandresortandcasino.com",
+    "live_date": "2010-04-08T00:00:00"
+  },
+  {
+    "domain": "mdm.desertdiamondcasino.com",
+    "live_date": "2013-05-31T00:00:00"
+  },
+  {
+    "domain": "skylandcasino.com",
+    "live_date": "2009-08-18T00:00:00"
+  },
+  {
+    "domain": "www.casinocenter.com",
+    "live_date": "2009-04-07T00:00:00"
+  },
+  {
+    "domain": "mobile.regencycasinos.com",
+    "live_date": "2013-07-08T00:00:00"
+  },
+  {
+    "domain": "registration.fouracescasino.org",
+    "live_date": "2006-05-10T00:00:00"
+  },
+  {
+    "domain": "it15.casino.com",
+    "live_date": "2013-05-21T00:00:00"
+  },
+  {
+    "domain": "red.greektowncasino.com",
+    "live_date": "2012-11-29T00:00:00"
+  },
+  {
+    "domain": "lcocasino.com",
+    "live_date": "2005-03-01T00:00:00"
+  },
+  {
+    "domain": "snocasino.com",
+    "live_date": "2012-07-06T20:31:56"
+  },
+  {
+    "domain": "fvexc210.casinonet.loc",
+    "live_date": "2013-03-19T00:00:00"
+  },
+  {
+    "domain": "fvexc211.casinonet.loc",
+    "live_date": "2013-03-19T00:00:00"
+  },
+  {
+    "domain": "fvexc212.casinonet.loc",
+    "live_date": "2013-03-19T00:00:00"
+  },
+  {
+    "domain": "webmail.casinonet.loc",
+    "live_date": "2013-03-19T00:00:00"
+  },
+  {
+    "domain": "webmail.fallsviewcasinoresort.com",
+    "live_date": "2013-03-19T00:00:00"
+  },
+  {
+    "domain": "remote.snocasino.com",
+    "live_date": "2009-06-16T18:54:41"
+  },
+  {
+    "domain": "casinonovascotia.com",
+    "live_date": "2016-09-16T00:00:00"
+  },
+  {
+    "domain": "www.casinonovascotia.com",
+    "live_date": "2016-09-16T00:00:00"
+  },
+  {
+    "domain": "banque-casino.fr",
+    "live_date": "2016-09-02T00:00:00"
+  },
+  {
+    "domain": "casinodrive.fr",
+    "live_date": "2016-09-01T00:00:00"
+  },
+  {
+    "domain": "www.groupe-casino.fr",
+    "live_date": "2016-07-18T00:00:00"
+  },
+  {
+    "domain": "casinotarragona.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "casino tarragona, s.l.u",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "www.casinotarragona.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "casino castillo de perelada, s.l.u.",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "casinoperalada.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "www.casinoperalada.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "vins.supercasino.fr",
+    "live_date": "2016-08-30T00:00:00"
+  },
+  {
+    "domain": "www.casinobarcelona.es",
+    "live_date": "2016-08-03T00:00:00"
+  },
+  {
+    "domain": "tciscoisepol01.desertdiamondcasino.com",
+    "live_date": "2016-08-23T00:00:00"
+  },
+  {
+    "domain": "clubcasinos.xyz",
+    "live_date": "2016-08-22T00:00:00"
+  },
+  {
+    "domain": "casino.co.tz",
+    "live_date": "2016-08-17T00:00:00"
+  },
+  {
+    "domain": "casinos.md",
+    "live_date": "2016-08-17T00:00:00"
+  },
+  {
+    "domain": "casino--en-ligne.regimefacile.org",
+    "live_date": "2016-08-16T20:12:00"
+  },
+  {
+    "domain": "www.casino--en-ligne.regimefacile.org",
+    "live_date": "2016-08-16T20:12:00"
+  },
+  {
+    "domain": "casinobarcelona.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "gran casino de barcelona s.l.u.",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "www.casinobarcelona.com",
+    "live_date": "2016-01-21T00:00:00"
+  },
+  {
+    "domain": "wbs.banque-casino.fr",
+    "live_date": "2016-08-02T00:00:00"
+  },
+  {
+    "domain": "next.dicecitycasino.com",
+    "live_date": "2016-07-19T20:46:53"
+  },
+  {
+    "domain": "next.prospecthallcasino.com",
+    "live_date": "2016-07-19T20:46:53"
+  },
+  {
+    "domain": "next.www.dicecitycasino.com",
+    "live_date": "2016-07-19T20:46:53"
+  },
+  {
+    "domain": "next.www.prospecthallcasino.com",
+    "live_date": "2016-07-19T20:46:53"
+  },
+  {
+    "domain": "m.redstarcasino.eu",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "m.rspcasino.com",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "www.redstarcasino.cn",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "www.redstarcasino.eu",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "www.rspcasino.com",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "www.rspcasino.ru",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "autodiscover.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "employment.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "fileshare.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "lync.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "psom.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "rdp.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "stun.menomineecasinoresort.com",
+    "live_date": "2016-06-29T00:00:00"
+  },
+  {
+    "domain": "www.mescoursescasino.fr",
+    "live_date": "2016-06-09T00:00:00"
+  },
+  {
+    "domain": "www.macartecasino.fr",
+    "live_date": "2016-06-21T00:00:00"
+  },
+  {
+    "domain": "catalogue.casino.fr",
+    "live_date": "2016-06-24T00:00:00"
+  },
+  {
+    "domain": "www.catalogue.casino.fr",
+    "live_date": "2016-06-24T00:00:00"
+  },
+  {
+    "domain": "reservations.waterviewcasino.com",
+    "live_date": "2016-06-15T02:57:38"
+  },
+  {
+    "domain": "www.reservations.waterviewcasino.com",
+    "live_date": "2016-06-15T02:57:38"
+  },
+  {
+    "domain": "securecasinoregistration.com",
+    "live_date": "2016-06-08T00:00:00"
+  },
+  {
+    "domain": "www.securecasinoregistration.com",
+    "live_date": "2016-06-08T00:00:00"
+  },
+  {
+    "domain": "m.rspcasino.ru",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "www.reservation.clearwatercasino.com",
+    "live_date": "2016-05-16T00:00:00"
+  },
+  {
+    "domain": "casinobaden.ch",
+    "live_date": "2015-12-03T05:33:58"
+  },
+  {
+    "domain": "grandcasinobaden.ch",
+    "live_date": "2015-12-03T05:33:58"
+  },
+  {
+    "domain": "postmaster@grandcasinobaden.ch",
+    "live_date": "2015-12-03T05:33:58"
+  },
+  {
+    "domain": "casino.com",
+    "live_date": "2016-03-31T00:00:00"
+  },
+  {
+    "domain": "reservations.svcasinoresort.com",
+    "live_date": "2016-03-25T00:00:00"
+  },
+  {
+    "domain": "crew.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "crewview.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "ess.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "resnet.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "resnetdev.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "vpn.casinorama.com",
+    "live_date": "2015-10-27T00:00:00"
+  },
+  {
+    "domain": "casinoworldcommunity.com",
+    "live_date": "2016-03-18T00:00:00"
+  },
+  {
+    "domain": "casino-automats.com",
+    "live_date": "2016-03-17T00:00:00"
+  },
+  {
+    "domain": "www.supercasino.fr",
+    "live_date": "2016-03-14T00:00:00"
+  },
+  {
+    "domain": "magazines-banque-casino.fr",
+    "live_date": "2016-03-03T00:00:00"
+  },
+  {
+    "domain": "www.magazines-banque-casino.fr",
+    "live_date": "2016-03-03T00:00:00"
+  },
+  {
+    "domain": "remote.ohiyacasino.com",
+    "live_date": "2013-01-16T00:00:00"
+  },
+  {
+    "domain": "www.remote.ohiyacasino.com",
+    "live_date": "2013-01-16T00:00:00"
+  },
+  {
+    "domain": "casinooyna.info",
+    "live_date": "2015-10-10T00:00:00"
+  },
+  {
+    "domain": "xn--canlcasino-0ub.com",
+    "live_date": "2015-10-10T00:00:00"
+  },
+  {
+    "domain": "xn--canlcasinolar-69b.com",
+    "live_date": "2015-10-10T00:00:00"
+  },
+  {
+    "domain": "www.mail.firstcouncilcasino.net",
+    "live_date": "2015-11-30T00:00:00"
+  },
+  {
+    "domain": "any.clearwatercasino.com",
+    "live_date": "2013-06-25T00:00:00"
+  },
+  {
+    "domain": "www.casinoarizona.com",
+    "live_date": "2009-02-04T16:40:22"
+  },
+  {
+    "domain": "reservations.palacecasinoresort.com",
+    "live_date": "2009-11-24T00:00:00"
+  },
+  {
+    "domain": "www.reservations.palacecasinoresort.com",
+    "live_date": "2009-11-24T00:00:00"
+  },
+  {
+    "domain": "email1.livecasino.social",
+    "live_date": "2016-02-08T00:00:00"
+  },
+  {
+    "domain": "lesacasino.com",
+    "live_date": "2016-01-27T00:00:00"
+  },
+  {
+    "domain": "casino portoroz, d.d.",
+    "live_date": "2015-11-06T00:00:00"
+  },
+  {
+    "domain": "casino.si",
+    "live_date": "2015-11-06T00:00:00"
+  },
+  {
+    "domain": "www.casino.si",
+    "live_date": "2015-11-06T00:00:00"
+  },
+  {
+    "domain": "es00.legendscasino.net",
+    "live_date": "2012-10-17T18:56:38"
+  },
+  {
+    "domain": "rio segundo casino fiesta 500 e.m.d",
+    "live_date": "2016-01-19T00:00:00"
+  },
+  {
+    "domain": "cardin.merkur-casino.cz",
+    "live_date": "2015-10-21T00:00:00"
+  },
+  {
+    "domain": "merkur casino a.s.",
+    "live_date": "2015-10-21T00:00:00"
+  },
+  {
+    "domain": "amenities.southpointcasino.com",
+    "live_date": "2015-12-04T00:00:00"
+  },
+  {
+    "domain": "www.amenities.southpointcasino.com",
+    "live_date": "2015-12-04T00:00:00"
+  },
+  {
+    "domain": "casinodebadajoz.es",
+    "live_date": "2015-11-20T00:00:00"
+  },
+  {
+    "domain": "casino-online-1.com",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "casino--rewards.co.uk",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "mobile--casino.co.uk",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "casino--slots.co.uk",
+    "live_date": "2015-11-04T00:00:00"
+  },
+  {
+    "domain": "casino--online.co.uk",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "online--casinos1.com",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "online-casinos-for-us-players.com",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "palms casino resort (fp holdings, l.p.)",
+    "live_date": "2015-11-13T19:10:38"
+  },
+  {
+    "domain": "casinos-1.co.uk",
+    "live_date": "2015-11-09T00:00:00"
+  },
+  {
+    "domain": "casino--uk.co.uk",
+    "live_date": "2015-11-09T00:00:00"
+  },
+  {
+    "domain": "online--casino1.com",
+    "live_date": "2015-11-09T00:00:00"
+  },
+  {
+    "domain": "online-casinos-accepting-us-players.com",
+    "live_date": "2015-11-09T00:00:00"
+  },
+  {
+    "domain": "bsademo.americancasinotechnology.com",
+    "live_date": "2015-09-22T00:00:00"
+  },
+  {
+    "domain": "www.bsademo.americancasinotechnology.com",
+    "live_date": "2015-09-22T00:00:00"
+  },
+  {
+    "domain": "www.casinogranmadrid.es",
+    "live_date": "2015-09-10T00:00:00"
+  },
+  {
+    "domain": "www.casinogranmadridonline.es",
+    "live_date": "2015-09-10T00:00:00"
+  },
+  {
+    "domain": "www.casinogranmadridtv.es",
+    "live_date": "2015-09-10T00:00:00"
+  },
+  {
+    "domain": "palacasino.com",
+    "live_date": "2015-09-21T00:00:00"
+  },
+  {
+    "domain": "rgp.bearrivercasino.com",
+    "live_date": "2015-09-11T00:00:00"
+  },
+  {
+    "domain": "www.rgp.bearrivercasino.com",
+    "live_date": "2015-09-11T00:00:00"
+  },
+  {
+    "domain": "halogen.casinorama.com",
+    "live_date": "2014-07-15T00:00:00"
+  },
+  {
+    "domain": "casino.football",
+    "live_date": "2015-08-24T00:00:00"
+  },
+  {
+    "domain": "casino.gg",
+    "live_date": "2015-08-24T00:00:00"
+  },
+  {
+    "domain": "casino.ruhr",
+    "live_date": "2015-08-24T00:00:00"
+  },
+  {
+    "domain": "www.magazines.banque-casino.fr",
+    "live_date": "2015-06-09T00:00:00"
+  },
+  {
+    "domain": "hotel.bearrivercasino.com",
+    "live_date": "2015-07-31T00:00:00"
+  },
+  {
+    "domain": "www.hotel.bearrivercasino.com",
+    "live_date": "2015-07-31T00:00:00"
+  },
+  {
+    "domain": "casino.com.mk",
+    "live_date": "2015-07-14T00:00:00"
+  },
+  {
+    "domain": "casino-technology.com",
+    "live_date": "2015-07-02T00:00:00"
+  },
+  {
+    "domain": "prairie meadows racetrack and casino, inc.",
+    "live_date": "2015-05-26T18:33:38"
+  },
+  {
+    "domain": "it19.casino.com",
+    "live_date": "2015-04-16T00:00:00"
+  },
+  {
+    "domain": "chat.it.casino.com",
+    "live_date": "2015-03-18T00:00:00"
+  },
+  {
+    "domain": "commercecasino.com",
+    "live_date": "2015-04-21T00:00:00"
+  },
+  {
+    "domain": "www.commercecasino.com",
+    "live_date": "2015-04-21T00:00:00"
+  },
+  {
+    "domain": "atlantis casino resort spa (golden road motor inn, inc.)",
+    "live_date": "2015-04-17T18:22:38"
+  },
+  {
+    "domain": "ivegas.casino.com",
+    "live_date": "2015-03-06T00:00:00"
+  },
+  {
+    "domain": "winners inn casino (winners hotel and casino, inc.",
+    "live_date": "2015-03-04T00:00:00"
+  },
+  {
+    "domain": "shop.southpointcasino.com",
+    "live_date": "2015-02-25T00:00:00"
+  },
+  {
+    "domain": "www.shop.southpointcasino.com",
+    "live_date": "2015-02-25T00:00:00"
+  },
+  {
+    "domain": "hollywood casino st. louis (st. louis gaming ventures, llc)",
+    "live_date": "2015-01-23T00:00:00"
+  },
+  {
+    "domain": "htng.hollywoodcasinostlouis.com",
+    "live_date": "2015-01-23T00:00:00"
+  },
+  {
+    "domain": "ocasg220.oxfordcasino.com",
+    "live_date": "2012-10-16T20:52:40"
+  },
+  {
+    "domain": "www.ocasg220.oxfordcasino.com",
+    "live_date": "2012-10-16T20:52:40"
+  },
+  {
+    "domain": "reservations.mountairycasino.com",
+    "live_date": "2014-04-14T00:00:00"
+  },
+  {
+    "domain": "autodiscover.bluelakecasino.com",
+    "live_date": "2012-07-31T00:00:00"
+  },
+  {
+    "domain": "bluelakecasino.com",
+    "live_date": "2012-07-31T00:00:00"
+  },
+  {
+    "domain": "legacy.hgcasino.com",
+    "live_date": "2013-06-12T00:00:00"
+  },
+  {
+    "domain": "mail01.hgcasino.com",
+    "live_date": "2013-06-12T00:00:00"
+  },
+  {
+    "domain": "autodiscover.indigoskycasino.com",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "autodiscover.indigoskycasino.us",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "isvmexcas01.indigoskycasino.us",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "isvmexdb01.indigoskycasino.us",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "mail2.indigoskycasino.com",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "mail.indigoskycasino.com",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "oa.indigoskycasino.com",
+    "live_date": "2013-07-12T00:00:00"
+  },
+  {
+    "domain": "autodiscover.choctawcasinos.com",
+    "live_date": "2014-10-10T00:00:00"
+  },
+  {
+    "domain": "webmail.choctawcasinos.com",
+    "live_date": "2014-10-10T00:00:00"
+  },
+  {
+    "domain": "best--online-casino.net",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "casino--bonus.com",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "casino--games.net",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "online--casino-bonus.com",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "online-gambling-casino.org",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "play--casino.com",
+    "live_date": "2014-10-08T00:00:00"
+  },
+  {
+    "domain": "kajot casino ltd.",
+    "live_date": "2014-09-29T00:00:00"
+  },
+  {
+    "domain": "www.kajot-casino.com",
+    "live_date": "2014-09-29T00:00:00"
+  },
+  {
+    "domain": "dashboard.kajot-casino.com",
+    "live_date": "2014-09-29T00:00:00"
+  },
+  {
+    "domain": "rcsmsworld.riversidecasinoandresort.com",
+    "live_date": "2014-09-26T20:22:28"
+  },
+  {
+    "domain": "www.rcsmsworld.riversidecasinoandresort.com",
+    "live_date": "2014-09-26T20:22:28"
+  },
+  {
+    "domain": "tech@casino.uni-stuttgart.de",
+    "live_date": "2010-11-22T08:58:03"
+  },
+  {
+    "domain": "wiki.casino.uni-stuttgart.de",
+    "live_date": "2010-11-22T08:58:03"
+  },
+  {
+    "domain": "atlantis casino resort spa(golden road motor inn, inc.)",
+    "live_date": "2014-09-17T16:31:54"
+  },
+  {
+    "domain": "casino tax rebate(432395 ontario inc.)",
+    "live_date": "2014-09-11T18:05:53"
+  },
+  {
+    "domain": "casinotaxrebate.com",
+    "live_date": "2014-09-11T18:05:53"
+  },
+  {
+    "domain": "www.casinotaxrebate.com",
+    "live_date": "2014-09-11T18:05:53"
+  },
+  {
+    "domain": "ru2.casino.com",
+    "live_date": "2014-07-15T00:00:00"
+  },
+  {
+    "domain": "login.casinogranmadrid.es",
+    "live_date": "2014-06-09T00:00:00"
+  },
+  {
+    "domain": "pas.casinogranmadrid.es",
+    "live_date": "2014-06-09T00:00:00"
+  },
+  {
+    "domain": "preproduccion.casinogranmadrid.es",
+    "live_date": "2014-06-09T00:00:00"
+  },
+  {
+    "domain": "tech.casinogranmadrid.es",
+    "live_date": "2014-06-09T00:00:00"
+  },
+  {
+    "domain": "deutschland.casino.com",
+    "live_date": "2014-05-19T00:00:00"
+  },
+  {
+    "domain": "www.cmesremisescasino.fr",
+    "live_date": "2014-05-26T00:00:00"
+  },
+  {
+    "domain": "casino tax rebate (432395 ontario inc.)",
+    "live_date": "2014-05-13T13:44:06"
+  },
+  {
+    "domain": "www.casinolab.fr",
+    "live_date": "2014-04-15T00:00:00"
+  },
+  {
+    "domain": "northstarcasinoresort.com",
+    "live_date": "2014-04-22T00:00:00"
+  },
+  {
+    "domain": "reservations.northstarcasinoresort.com",
+    "live_date": "2014-04-22T00:00:00"
+  },
+  {
+    "domain": "choctawcasinos.com",
+    "live_date": "2014-02-13T00:00:00"
+  },
+  {
+    "domain": "gratonresortcasino.com",
+    "live_date": "2014-04-16T06:11:40"
+  },
+  {
+    "domain": "it18.casino.com",
+    "live_date": "2013-12-13T00:00:00"
+  },
+  {
+    "domain": "jacksoncasino.com",
+    "live_date": "2011-12-14T00:00:00"
+  },
+  {
+    "domain": "it17.casino.com",
+    "live_date": "2013-10-23T00:00:00"
+  },
+  {
+    "domain": "casinoloco.com",
+    "live_date": "2013-11-14T00:00:00"
+  },
+  {
+    "domain": "www.casinoloco.com",
+    "live_date": "2013-11-14T00:00:00"
+  },
+  {
+    "domain": "casinoworldchallenge.com",
+    "live_date": "2013-06-07T00:00:00"
+  },
+  {
+    "domain": "https://assurance.preprod.backoffice.banque-casino.fr",
+    "live_date": "2011-03-23T00:00:00"
+  },
+  {
+    "domain": "www.casinoworldchallenge.com",
+    "live_date": "2013-04-05T00:00:00"
+  },
+  {
+    "domain": "www.littlesixcasino.com",
+    "live_date": "2010-10-12T00:00:00"
+  },
+  {
+    "domain": "www.southpointcasino.com",
+    "live_date": "2011-03-17T00:00:00"
+  },
+  {
+    "domain": "res.goldengatecasino.com",
+    "live_date": "2012-05-07T00:00:00"
+  },
+  {
+    "domain": "employee.starcasino.com",
+    "live_date": "2010-08-30T00:00:00"
+  },
+  {
+    "domain": "autodiscover.osagecasinos.com",
+    "live_date": "2012-06-28T00:00:00"
+  },
+  {
+    "domain": "webmail.osagecasinos.com",
+    "live_date": "2012-06-28T00:00:00"
+  },
+  {
+    "domain": "casino gaming technology, inc.",
+    "live_date": "2011-11-09T20:43:11"
+  },
+  {
+    "domain": "casinogamingtechnologytx.com",
+    "live_date": "2011-11-09T20:43:11"
+  },
+  {
+    "domain": "www.casinogamingtechnologytx.com",
+    "live_date": "2011-11-09T20:43:11"
+  },
+  {
+    "domain": "fb.casinodeparis.fr",
+    "live_date": "2013-02-04T00:00:00"
+  },
+  {
+    "domain": "723 s. casino center blvd.",
+    "live_date": "2010-01-27T00:00:00"
+  },
+  {
+    "domain": "webmail.hebergement.groupe-casino.fr",
+    "live_date": "2012-11-19T00:00:00"
+  },
+  {
+    "domain": "www.casinoniagara.com",
+    "live_date": "2013-03-25T00:00:00"
+  },
+  {
+    "domain": "hotel.bluelakecasino.com",
+    "live_date": "2009-06-05T00:00:00"
+  },
+  {
+    "domain": "www.hotel.bluelakecasino.com",
+    "live_date": "2009-06-05T00:00:00"
+  },
+  {
+    "domain": "estore.cdacasino.com",
+    "live_date": "2008-05-05T00:00:00"
+  },
+  {
+    "domain": "fallsviewcasinoresort.com",
+    "live_date": "2013-03-25T00:00:00"
+  },
+  {
+    "domain": "reservations.redgartercasino.com",
+    "live_date": "2012-03-09T00:00:00"
+  },
+  {
+    "domain": "winners inn casino (winners hotel and casino, inc.)",
+    "live_date": "2013-02-25T11:07:03"
+  },
+  {
+    "domain": "clearwatercasino.com",
+    "live_date": "2007-12-19T00:00:00"
+  },
+  {
+    "domain": "fourwindscasino.com",
+    "live_date": "2011-09-28T00:00:00"
+  },
+  {
+    "domain": "doubledowncasino.com",
+    "live_date": "2011-09-26T21:20:37"
+  },
+  {
+    "domain": "chumashcasino.com",
+    "live_date": "2010-08-26T00:00:00"
+  },
+  {
+    "domain": "externallms.fallsviewcasinoresort.com",
+    "live_date": "2010-04-07T00:00:00"
+  },
+  {
+    "domain": "ncbs.casinonet.loc",
+    "live_date": "2010-04-07T00:00:00"
+  },
+  {
+    "domain": "resnet.fallsviewcasinoresort.com",
+    "live_date": "2010-04-07T00:00:00"
+  },
+  {
+    "domain": "res.atlanticclubcasino.com",
+    "live_date": "2012-03-05T00:00:00"
+  },
+  {
+    "domain": "motorcitycasino.com",
+    "live_date": "2011-12-07T00:00:00"
+  },
+  {
+    "domain": "casinoarizona.com",
+    "live_date": "2012-05-31T00:00:00"
+  },
+  {
+    "domain": "reservations.coushattacasinoresort.com",
+    "live_date": "2011-11-06T00:00:00"
+  },
+  {
+    "domain": "themillcasino.com",
+    "live_date": "2012-12-18T16:45:59"
+  },
+  {
+    "domain": "casinosanremo.it",
+    "live_date": "2012-01-09T10:14:34"
+  },
+  {
+    "domain": "www.niagarapokersupply.com",
+    "live_date": "2004-10-05T00:00:00"
+  },
+  {
+    "domain": "affiliates.poker-reality.com",
+    "live_date": "2010-12-08T22:55:35"
+  },
+  {
+    "domain": "pokerconnection.pokernexus.com",
+    "live_date": "2009-07-27T10:51:08"
+  },
+  {
+    "domain": "www.b2bpoker.com",
+    "live_date": "2009-03-11T09:19:45"
+  },
+  {
+    "domain": "www.wpapoker.org",
+    "live_date": "2007-09-11T00:00:00"
+  },
+  {
+    "domain": "www.pokerchips.com",
+    "live_date": "2008-05-28T00:00:00"
+  },
+  {
+    "domain": "europokerchips.com",
+    "live_date": "2009-12-13T23:44:14"
+  },
+  {
+    "domain": "www.europokerchips.com",
+    "live_date": "2009-12-13T23:44:14"
+  },
+  {
+    "domain": "network.powerpokerclub.com",
+    "live_date": "2009-07-31T19:05:11"
+  },
+  {
+    "domain": "www.network.powerpokerclub.com",
+    "live_date": "2009-07-31T19:05:11"
+  },
+  {
+    "domain": "propokergear.com",
+    "live_date": "2009-06-03T17:33:21"
+  },
+  {
+    "domain": "www.propokergear.com",
+    "live_date": "2009-06-03T17:33:21"
+  },
+  {
+    "domain": "www.pokerdandy.com",
+    "live_date": "2007-06-14T20:23:25"
+  },
+  {
+    "domain": "www.pitbullpoker.com",
+    "live_date": "2007-10-09T00:00:00"
+  },
+  {
+    "domain": "action poker gaming inc.",
+    "live_date": "2008-04-11T00:00:00"
+  },
+  {
+    "domain": "www.fulltiltpoker.com",
+    "live_date": "2007-05-17T00:00:00"
+  },
+  {
+    "domain": "www.boylepoker.com",
+    "live_date": "2007-08-23T00:00:00"
+  },
+  {
+    "domain": "secure.pokerchamps.com",
+    "live_date": "2006-06-07T00:00:00"
+  },
+  {
+    "domain": "reddiamondpoker.com",
+    "live_date": "2008-10-10T00:00:00"
+  },
+  {
+    "domain": "poker gaming products, inc.",
+    "live_date": "2006-11-22T00:00:00"
+  },
+  {
+    "domain": "www.pokergamingproducts.com",
+    "live_date": "2006-11-22T00:00:00"
+  },
+  {
+    "domain": "www.smartpokertraining.com",
+    "live_date": "2009-05-23T23:00:53"
+  },
+  {
+    "domain": "pokerplayersalliance.org",
+    "live_date": "2007-02-20T00:00:00"
+  },
+  {
+    "domain": "blackstackpoker.com",
+    "live_date": "2011-11-29T00:00:00"
+  },
+  {
+    "domain": "bayareapokerchip.com",
+    "live_date": "2009-04-16T00:00:00"
+  },
+  {
+    "domain": "www.bayareapokerchip.com",
+    "live_date": "2009-04-16T00:00:00"
+  },
+  {
+    "domain": "pokertickets.com",
+    "live_date": "2010-12-17T00:00:00"
+  },
+  {
+    "domain": "www.pokertickets.com",
+    "live_date": "2010-12-17T00:00:00"
+  },
+  {
+    "domain": "www.yourcollegepokerclub.com",
+    "live_date": "2011-03-22T00:22:46"
+  },
+  {
+    "domain": "yourcollegepokerclub.com",
+    "live_date": "2011-03-22T00:22:46"
+  },
+  {
+    "domain": "north texas poker supply co.",
+    "live_date": "2011-10-17T19:16:03"
+  },
+  {
+    "domain": "northtexaspokersupplyco.com",
+    "live_date": "2011-10-17T19:16:03"
+  },
+  {
+    "domain": "www.northtexaspokersupplyco.com",
+    "live_date": "2011-10-17T19:16:03"
+  },
+  {
+    "domain": "regalpokertables.com",
+    "live_date": "2011-01-27T00:00:00"
+  },
+  {
+    "domain": "www.regalpokertables.com",
+    "live_date": "2011-01-27T00:00:00"
+  },
+  {
+    "domain": "mpplobby14.frenchpokernetwork.fr",
+    "live_date": "2010-08-12T06:13:58"
+  },
+  {
+    "domain": "mppflash14.frenchpokernetwork.fr",
+    "live_date": "2011-05-05T05:50:56"
+  },
+  {
+    "domain": "montestarspoker.me",
+    "live_date": "2011-08-16T00:00:00"
+  },
+  {
+    "domain": "mppgs14.reseaupokerfrance.fr",
+    "live_date": "2010-08-05T08:49:36"
+  },
+  {
+    "domain": "5050poker.com",
+    "live_date": "2011-06-01T00:00:00"
+  },
+  {
+    "domain": "mppgs14.frenchpokernetwork.fr",
+    "live_date": "2010-08-05T08:23:04"
+  },
+  {
+    "domain": "mppvalueadds14.frenchpokernetwork.fr",
+    "live_date": "2010-08-05T11:02:19"
+  },
+  {
+    "domain": "pokervt.com",
+    "live_date": "2011-06-27T22:00:47"
+  },
+  {
+    "domain": "payments.thenutspokerleague.com",
+    "live_date": "2012-02-13T12:50:10"
+  },
+  {
+    "domain": "secure.leggopoker.com",
+    "live_date": "2008-12-11T00:00:00"
+  },
+  {
+    "domain": "www.secure.leggopoker.com",
+    "live_date": "2008-12-11T00:00:00"
+  },
+  {
+    "domain": "golden ring poker ltd.",
+    "live_date": "2008-09-18T00:00:00"
+  },
+  {
+    "domain": "grclubpoker.com",
+    "live_date": "2008-09-18T00:00:00"
+  },
+  {
+    "domain": "thepokerdepot.com",
+    "live_date": "2010-06-18T00:00:00"
+  },
+  {
+    "domain": "www.thepokerdepot.com",
+    "live_date": "2010-06-18T00:00:00"
+  },
+  {
+    "domain": "mobile.fulltiltpoker.net",
+    "live_date": "2013-12-19T00:00:00"
+  },
+  {
+    "domain": "pokergamingproducts.com",
+    "live_date": "2007-09-09T00:00:00"
+  },
+  {
+    "domain": "www.squirrelpoker.co.uk",
+    "live_date": "2010-05-07T00:00:00"
+  },
+  {
+    "domain": "homeseriespoker.com",
+    "live_date": "2007-06-01T00:00:00"
+  },
+  {
+    "domain": "poker face corp.",
+    "live_date": "2007-04-24T00:00:00"
+  },
+  {
+    "domain": "ssl.poker.co.jp",
+    "live_date": "2007-04-24T00:00:00"
+  },
+  {
+    "domain": "amanpoker.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "pokerkh.net",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "temanpoker99.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "18poker.net",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "kampungpoker.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "kipaspoker.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "lazadapoker.net",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "negarapoker.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "pokerajaib.net",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "pokerblash.com",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "resmipoker.org",
+    "live_date": "2016-06-07T00:00:00"
+  },
+  {
+    "domain": "cspoker.win",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "poker--strategy.ru",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "acehpoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "anakpoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "bengkelpoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "cantikpoker168.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "doyanpoker188.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "galeripoker.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "iblispoker.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "kaptenpoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "kartupoker99.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "koranpoker.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "lakunipoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "manapoker.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "poker303.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "poker899.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "poker899.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokerbbm.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokerbintang.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokercrown138.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokermi.org",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokermu88.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokerv.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokerwin88.biz",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "pokerwin88.net",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "semutpoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "sentapoker.biz",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "sompoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "yoyopoker.com",
+    "live_date": "2016-06-06T00:00:00"
+  },
+  {
+    "domain": "forumdewapoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "188maxpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "5spoker.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "7mpoker.info",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "99onlinepoker.club",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "abahpoker.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "asikpoker.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "beincashpoker.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "berjaya99poker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "bet2poker.club",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "binuspoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "citipoker88.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "cmdpoker.info",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "cocpoker.co",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "feraripoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "goal88poker.info",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "hobbypoker99.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "ingatpoker.asia",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "jamurpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "jokerpoker88.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "jokipoker.info",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "kadopoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "kaptenpoker.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "mgmcpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "minionpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "n99poker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "nowpoker88.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "padangpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokemonpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokerastro.biz",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokerceria88.net",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokerdam.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokergrup.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "pokerkini.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "renpoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "renpoker.org",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "sgopoker.com",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "sogopoker.in",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "sogopoker.me",
+    "live_date": "2016-06-05T00:00:00"
+  },
+  {
+    "domain": "28bwinpoker.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "arenapoker88.co",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "armadapoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "babepoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "iopoker.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "kingpoker99.club",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "kudapoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "manapoker.org",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "msnpoker.org",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerarwana.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerdewi.biz",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerdewi.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerfox99.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerjazz.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerkini.info",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerkini.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokermu88.info",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokertiam.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "sagapoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "tdpoker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "vbpoker.net",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "vegas388poker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "x77poker.com",
+    "live_date": "2016-06-04T00:00:00"
+  },
+  {
+    "domain": "pokerdom-club.poker",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokerdom-online.co",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "online-pokerdom.co",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "poker-dom.poker",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "sehatpoker.net",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "cumapoker.poker",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "sedappoker.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "bsopoker118.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "dadupoker.poker",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "fairpoker588.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "gopoker77.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "indopoker303.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "jelaspoker.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "jelaspoker.info",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "kapalpoker.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "kfcpoker.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "magicpoker66.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pamanpoker.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "poker012.info",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokerace77.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokerbaik.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokercash888.org",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokeronlinehq.net",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokerperawan.com",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "pokerv88.net",
+    "live_date": "2016-06-02T00:00:00"
+  },
+  {
+    "domain": "hokipoker.org",
+    "live_date": "2016-05-27T00:00:00"
+  },
+  {
+    "domain": "bisnispoker.net",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "d5poker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "delimapoker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "dewapokerqq.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "dokterpoker.co",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "gemilangpoker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "indowebpoker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "poker224.net",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "poker7k.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "raksasapoker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "raksasapoker.net",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "rumuspoker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "twin88poker.com",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "wayangpoker.net",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "zmpoker.net",
+    "live_date": "2016-05-26T00:00:00"
+  },
+  {
+    "domain": "28bwinpoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "anekapoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "armadapoker.net",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "aspoker99.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "ayopoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "betofpoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "codpoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "daddy303poker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "genkpoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "manapoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "maripoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "poker-6.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "pokerfox99.net",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "pokerjeep.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "pokernusa.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "ucokpoker.com",
+    "live_date": "2016-05-25T00:00:00"
+  },
+  {
+    "domain": "388poker.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "54dewapoker.org",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "agenpoker.house",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "ayahpoker.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "bandarpoker77.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "bapapoker.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "cmdpoker.org",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "crotpoker.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "dewanagapoker.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "goal88poker.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "indovippoker.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "jokipoker.org",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "koranpoker.org",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "makatipoker.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "masterpoker188.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "menangpoker.online",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "papipoker.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "poker888.online",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokeralexa.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokerhelo.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokermi.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokermi.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokermiyabi.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokermu.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "pokersemut.net",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "qqpokergame.com",
+    "live_date": "2016-05-20T00:00:00"
+  },
+  {
+    "domain": "asiapoker77.asia",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "midas303poker.org",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "oriental303poker.co",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "pokeronlineindonesia.poker",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "pokeronlineindonesia.pro",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "pokeronline.money",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "pokerr.site",
+    "live_date": "2016-05-19T00:00:00"
+  },
+  {
+    "domain": "mainpoker99.com",
+    "live_date": "2016-05-15T00:00:00"
+  },
+  {
+    "domain": "399poker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "asianpoker11.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "asiapoker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "b2poker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "hondapoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "indotigerpoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "ingatpoker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "jokipoker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "poker021.info",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokerastro.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokerbo.pw",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokerdewa88.pw",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokerlova.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokermbc.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "sangkarpoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "sohopoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "tantepoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "transpoker88.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "winspoker11.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "x99poker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "zienpoker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "seripoker.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "seripoker.net",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "pokergalau.com",
+    "live_date": "2016-05-12T00:00:00"
+  },
+  {
+    "domain": "wirapoker.net",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "bisnispoker.com",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "ligapokerqq.net",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "mentari88poker.com",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "toyotapoker.com",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "tuanpoker.com",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "vbopoker.com",
+    "live_date": "2016-05-09T00:00:00"
+  },
+  {
+    "domain": "amanpoker.net",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "berkahpoker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "berkahpoker.net",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "jhonpoker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "kebunpoker.poker",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "poker218.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "pokerkh.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "wayangpoker.biz",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "wayangpoker.poker",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "win7poker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "zmpoker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "asiapoker77.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "bannerpoker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "bozpoker.com",
+    "live_date": "2016-05-08T00:00:00"
+  },
+  {
+    "domain": "234poker.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "3mpoker.top",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "akupoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "ayomainpoker.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "beruangpoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "bet77poker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "dagopoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "divpoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "doyanpoker888.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "flbpoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "funpoker77.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "iblispoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "idpokerstars.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "jppoker.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "kamipoker.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "masterpoker99.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "midas303poker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "pokerbo.biz",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "pokeridola.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "pokerjin.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "pokerjin.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "pokermi.biz",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "sbobetpoker88.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "sobatpoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "starpoker88.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "sundulpoker.net",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "viapoker.com",
+    "live_date": "2016-05-04T00:00:00"
+  },
+  {
+    "domain": "hitspoker.com",
+    "live_date": "2016-05-02T00:00:00"
+  },
+  {
+    "domain": "qaqapoker.net",
+    "live_date": "2016-05-02T00:00:00"
+  },
+  {
+    "domain": "palace168poker.com",
+    "live_date": "2016-04-29T00:00:00"
+  },
+  {
+    "domain": "disinipoker.com",
+    "live_date": "2016-04-26T00:00:00"
+  },
+  {
+    "domain": "indpoker88.com",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "pokernasional.com",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "pokerpelangi.poker",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "saranapoker.com",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "saranapoker.poker",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "x800poker.com",
+    "live_date": "2016-04-22T00:00:00"
+  },
+  {
+    "domain": "wirapoker.com",
+    "live_date": "2016-04-19T00:00:00"
+  },
+  {
+    "domain": "arenapoker88.net",
+    "live_date": "2016-04-15T00:00:00"
+  },
+  {
+    "domain": "indopokers.com",
+    "live_date": "2016-04-12T00:00:00"
+  },
+  {
+    "domain": "galaupoker.net",
+    "live_date": "2016-04-12T00:00:00"
+  },
+  {
+    "domain": "botakpoker.com",
+    "live_date": "2016-04-12T00:00:00"
+  },
+  {
+    "domain": "cahayapoker.net",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "itupoker.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "megapoker88.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "mgmpoker88.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "niagapoker.org",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "pokeremas.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "pokerkiukiu.info",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "pokervovo.net",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "royalpoker99.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "sempurnapoker.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "turnpoker99.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "pokeraladin1001.com",
+    "live_date": "2016-03-29T00:00:00"
+  },
+  {
+    "domain": "peripoker.com",
+    "live_date": "2016-03-28T00:00:00"
+  },
+  {
+    "domain": "pokerdarat.com",
+    "live_date": "2016-03-17T00:00:00"
+  },
+  {
+    "domain": "cumapoker.net",
+    "live_date": "2015-12-17T00:00:00"
+  },
+  {
+    "domain": "cumapoker.info",
+    "live_date": "2016-01-24T00:00:00"
+  },
+  {
+    "domain": "semutpoker.net",
+    "live_date": "2016-02-23T00:00:00"
+  },
+  {
+    "domain": "pokersuperman.com",
+    "live_date": "2016-02-02T00:00:00"
+  },
+  {
+    "domain": "agenpoker.com",
+    "live_date": "2016-01-29T00:00:00"
+  },
+  {
+    "domain": "arespoker.com",
+    "live_date": "2016-01-22T00:00:00"
+  },
+  {
+    "domain": "detikpoker.net",
+    "live_date": "2016-01-19T00:00:00"
+  },
+  {
+    "domain": "poker s.p.a.",
+    "live_date": "2015-12-01T00:00:00"
+  },
+  {
+    "domain": "www.pokerinsight.com",
+    "live_date": "2005-04-27T18:22:17"
+  },
+  {
+    "domain": "pokeriron.com",
+    "live_date": "2015-10-15T00:00:00"
+  },
+  {
+    "domain": "www.pokeriron.com",
+    "live_date": "2015-10-15T00:00:00"
+  },
+  {
+    "domain": "caturpoker.com",
+    "live_date": "2015-09-23T00:00:00"
+  },
+  {
+    "domain": "poker-shop.co.uk",
+    "live_date": "2015-03-17T00:00:00"
+  },
+  {
+    "domain": "www.poker-shop.co.uk",
+    "live_date": "2015-03-17T00:00:00"
+  },
+  {
+    "domain": "oldwestpokersupplies.com",
+    "live_date": "2014-12-17T17:30:47"
+  },
+  {
+    "domain": "www.oldwestpokersupplies.com",
+    "live_date": "2014-12-17T17:30:47"
+  },
+  {
+    "domain": "www.zenpokermentoring.com",
+    "live_date": "2014-12-17T00:00:00"
+  },
+  {
+    "domain": "zenpokermentoring.com",
+    "live_date": "2014-12-17T00:00:00"
+  },
+  {
+    "domain": "redchippoker.com",
+    "live_date": "2014-11-10T00:00:00"
+  },
+  {
+    "domain": "www.redchippoker.com",
+    "live_date": "2014-11-10T00:00:00"
+  },
+  {
+    "domain": "fulltiltpoker.net",
+    "live_date": "2014-10-16T00:00:00"
+  },
+  {
+    "domain": "download.fulltiltpoker.net",
+    "live_date": "2014-10-16T00:00:00"
+  },
+  {
+    "domain": "u.fulltiltpoker.net",
+    "live_date": "2014-10-16T00:00:00"
+  },
+  {
+    "domain": "update.fulltiltpoker.net",
+    "live_date": "2014-10-16T00:00:00"
+  },
+  {
+    "domain": "unfoldpoker.com",
+    "live_date": "2014-07-09T00:00:00"
+  },
+  {
+    "domain": "www.unfoldpoker.com",
+    "live_date": "2014-07-09T00:00:00"
+  },
+  {
+    "domain": "www.playgroundpoker.ca",
+    "live_date": "2014-04-10T00:00:00"
+  },
+  {
+    "domain": "fasttrackpoker.com",
+    "live_date": "2013-04-29T16:14:29"
+  },
+  {
+    "domain": "www.fasttrackpoker.com",
+    "live_date": "2013-04-29T16:14:29"
+  },
+  {
+    "domain": "www.pokernstuff.com",
+    "live_date": "2013-04-19T00:00:00"
+  },
+  {
+    "domain": "mrcpoker.com",
+    "live_date": "2013-04-04T22:45:23"
+  },
+  {
+    "domain": "mrc poker store (mini royal creations ltd.)",
+    "live_date": "2013-04-04T22:45:23"
+  },
+  {
+    "domain": "www.mrcpoker.com",
+    "live_date": "2013-04-04T22:45:23"
+  },
+  {
+    "domain": "bbopokertables.com",
+    "live_date": "2012-08-04T00:00:00"
+  },
+  {
+    "domain": "www.bbopokertables.com",
+    "live_date": "2012-08-04T00:00:00"
+  },
+  {
+    "domain": "wage-roulette--wage-roulette.europe-west4.hosted.app",
+    "live_date": "2026-02-23T17:37:57"
+  },
+  {
+    "domain": "gender-reveal-roulette--pink-or-blue.us-central1.hosted.app",
+    "live_date": "2026-02-20T01:26:01"
+  },
+  {
+    "domain": "roulette--online.com",
+    "live_date": "2026-02-09T00:04:22"
+  },
+  {
+    "domain": "restaurant-roulette--restaurant-roulette-a6a29.us-east4.hosted.app",
+    "live_date": "2026-01-17T12:33:33"
+  },
+  {
+    "domain": "roulette-prd--lc.apid38erg.com",
+    "live_date": "2026-01-16T23:14:59"
+  },
+  {
+    "domain": "roulette---rating.ru",
+    "live_date": "2026-01-16T04:57:27"
+  },
+  {
+    "domain": "online-casino-roulette-crack-de-de--263158488.printrepair.de",
+    "live_date": "2026-01-14T00:00:00"
+  },
+  {
+    "domain": "roulette-strategien-de-de--1815177.women-in-technology.de",
+    "live_date": "2026-01-09T00:00:00"
+  },
+  {
+    "domain": "forum-roulette-casino-de-de--796906240.kosmetik-stralsund.de",
+    "live_date": "2025-11-13T19:12:33"
+  },
+  {
+    "domain": "www.forum-roulette-casino-de-de--796906240.kosmetik-stralsund.de",
+    "live_date": "2025-11-13T04:35:44"
+  },
+  {
+    "domain": "www.roulette-chance-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-10-10T16:17:34"
+  },
+  {
+    "domain": "roulette-chance-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-10-10T12:47:39"
+  },
+  {
+    "domain": "metropolis-roulette---slots-iulius.kath-kirche-buehl.de",
+    "live_date": "2025-10-02T22:49:12"
+  },
+  {
+    "domain": "www.metropolis-roulette---slots-iulius.kath-kirche-buehl.de",
+    "live_date": "2025-09-29T08:21:22"
+  },
+  {
+    "domain": "flirty-casino-chat-roulette--lucky-flirty-casino.europe-west4.hosted.app",
+    "live_date": "2025-09-19T14:20:23"
+  },
+  {
+    "domain": "www.roulette-strategien-de-de--1815177.women-in-technology.de",
+    "live_date": "2025-09-17T03:20:17"
+  },
+  {
+    "domain": "casino-la-roulette-jeu-gratuit-de-de--14707347.borsan.de",
+    "live_date": "2025-08-15T00:00:00"
+  },
+  {
+    "domain": "roulette-games-to-play-online-de-de--14707347.borsan.de",
+    "live_date": "2025-08-11T00:00:00"
+  },
+  {
+    "domain": "odds-at-winning-at-roulette-de-de--623836212.borsan.de",
+    "live_date": "2025-07-01T00:00:00"
+  },
+  {
+    "domain": "roulette-psychic-free-de-de--273337269.borsan.de",
+    "live_date": "2025-06-18T00:00:00"
+  },
+  {
+    "domain": "free-bet-online-roulette-de-de--364493411.printrepair.de",
+    "live_date": "2025-05-20T00:00:00"
+  },
+  {
+    "domain": "free-roulette-game-neighbour-bets-de-de--5642742.printrepair.de",
+    "live_date": "2025-05-04T00:00:00"
+  },
+  {
+    "domain": "roulette--attyx-incentive-6e8cf.us-central1.hosted.app",
+    "live_date": "2025-04-07T01:39:06"
+  },
+  {
+    "domain": "roulette-incentive--attyxai-453107.us-central1.hosted.app",
+    "live_date": "2025-04-03T04:54:15"
+  },
+  {
+    "domain": "sdr-roulette--attyx-f947d.us-central1.hosted.app",
+    "live_date": "2025-03-31T19:46:03"
+  },
+  {
+    "domain": "sdr-roulette--attyxai-453107.us-central1.hosted.app",
+    "live_date": "2025-03-31T20:50:43"
+  },
+  {
+    "domain": "www.roulette-casino-directory-de-de--587028110.jasont.de",
+    "live_date": "2024-10-04T00:00:00"
+  },
+  {
+    "domain": "www.7-in-1-casino-roulette-de-de--25135353.jasont.de",
+    "live_date": "2024-09-21T00:00:00"
+  },
+  {
+    "domain": "7-in-1-casino-roulette-de-de--25135353.jasont.de",
+    "live_date": "2024-08-12T00:00:00"
+  },
+  {
+    "domain": "casino-morongo-roulette-de-de--819575729.borsan.de",
+    "live_date": "2024-07-10T00:00:00"
+  },
+  {
+    "domain": "play-roulette-for-fun-free-de-de--274841149.borsan.de",
+    "live_date": "2024-07-04T00:00:00"
+  },
+  {
+    "domain": "roulette-casino-directory-de-de--587028110.jasont.de",
+    "live_date": "2024-06-23T00:00:00"
+  },
+  {
+    "domain": "roulette-wheel-iq-cube-video-de-de--79027042.wingforum.de",
+    "live_date": "2024-06-09T00:00:00"
+  },
+  {
+    "domain": "www.roulette-online-betting-de-de--25135353.jasont.de",
+    "live_date": "2024-06-09T00:00:00"
+  },
+  {
+    "domain": "roulette-online-betting-de-de--25135353.jasont.de",
+    "live_date": "2024-06-07T00:00:00"
+  },
+  {
+    "domain": "cpanel.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "cpcalendars.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "cpcontacts.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "mail.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "webdisk.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "webmail.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "www.roulette--online.com",
+    "live_date": "2023-04-05T00:00:00"
+  },
+  {
+    "domain": "roulette intermedium inc.",
+    "live_date": "2022-04-19T00:00:00"
+  },
+  {
+    "domain": "roulette.org",
+    "live_date": "2022-04-19T00:00:00"
+  },
+  {
+    "domain": "www.roulette.org",
+    "live_date": "2022-04-19T00:00:00"
+  },
+  {
+    "domain": "autodiscover.roulette--online.com",
+    "live_date": "2018-10-28T00:00:00"
+  },
+  {
+    "domain": "roulette.aseanparasports.org",
+    "live_date": "2018-10-28T00:00:00"
+  },
+  {
+    "domain": "www.roulette.aseanparasports.org",
+    "live_date": "2018-10-28T00:00:00"
+  },
+  {
+    "domain": "roulette.senze-media.com",
+    "live_date": "2018-04-16T00:00:00"
+  },
+  {
+    "domain": "www.roulette.senze-media.com",
+    "live_date": "2018-04-16T00:00:00"
+  },
+  {
+    "domain": "blackjack-trainer-dev--bebo-blackjack-trainer.europe-west4.hosted.app",
+    "live_date": "2026-02-24T20:07:22"
+  },
+  {
+    "domain": "blackjack-trainer--bebo-blackjack-trainer.europe-west4.hosted.app",
+    "live_date": "2025-12-28T11:18:40"
+  },
+  {
+    "domain": "blackjack--online.info",
+    "live_date": "2026-02-07T18:58:19"
+  },
+  {
+    "domain": "www.blackjack--online.info",
+    "live_date": "2026-02-07T18:58:19"
+  },
+  {
+    "domain": "blackjack-prd--lc.apid38erg.com",
+    "live_date": "2026-01-17T03:34:25"
+  },
+  {
+    "domain": "casino-blackjack-side-bets-de-de--449066962.menschistmensch.de",
+    "live_date": "2026-01-09T00:00:00"
+  },
+  {
+    "domain": "wizard-of-odds-2-deck-blackjack-de-de--205706827.printrepair.de",
+    "live_date": "2025-08-30T00:00:00"
+  },
+  {
+    "domain": "blackjack-trainer-backend--blackjack-ace-trainer-ux5j9.us-central1.hosted.app",
+    "live_date": "2025-07-05T07:24:30"
+  },
+  {
+    "domain": "blackjack-casino-dealer-rules-de-de--14707347.borsan.de",
+    "live_date": "2025-06-25T00:00:00"
+  },
+  {
+    "domain": "www.blackjack-casino-dealer-rules-de-de--14707347.borsan.de",
+    "live_date": "2025-06-25T00:00:00"
+  },
+  {
+    "domain": "free-casino-games-blackjack-de-de--203671981.borsan.de",
+    "live_date": "2025-06-21T00:00:00"
+  },
+  {
+    "domain": "blackjack-trainer-staging--bebo-blackjack-trainer.europe-west4.hosted.app",
+    "live_date": "2025-01-21T17:16:23"
+  },
+  {
+    "domain": "casino-bruxelles-blackjack-de-de--96972621.a-j-a.de",
+    "live_date": "2024-09-14T09:50:25"
+  },
+  {
+    "domain": "blackjack-ballroom-casino-login-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-31T04:37:57"
+  },
+  {
+    "domain": "blackjack-21-online-casino-de-de--14707347.borsan.de",
+    "live_date": "2024-07-07T00:00:00"
+  },
+  {
+    "domain": "blackjack--online.osoandme.com",
+    "live_date": "2023-11-13T14:00:59"
+  },
+  {
+    "domain": "www.blackjack--playerz.com",
+    "live_date": "2023-03-13T00:00:00"
+  },
+  {
+    "domain": "blackjack--playerz.com",
+    "live_date": "2020-08-01T21:31:15"
+  },
+  {
+    "domain": "blackjack--games.info",
+    "live_date": "2019-12-04T00:00:00"
+  },
+  {
+    "domain": "cpanel.blackjack--online.info",
+    "live_date": "2018-08-31T00:00:00"
+  },
+  {
+    "domain": "mail.blackjack--online.info",
+    "live_date": "2018-08-31T00:00:00"
+  },
+  {
+    "domain": "webdisk.blackjack--online.info",
+    "live_date": "2018-08-31T00:00:00"
+  },
+  {
+    "domain": "webmail.blackjack--online.info",
+    "live_date": "2018-08-31T00:00:00"
+  },
+  {
+    "domain": "blackjack55.com",
+    "live_date": "2018-03-13T00:00:00"
+  },
+  {
+    "domain": "blackjacktactical.com",
+    "live_date": "2017-12-29T00:00:00"
+  },
+  {
+    "domain": "www.blackjacktactical.com",
+    "live_date": "2017-12-29T00:00:00"
+  },
+  {
+    "domain": "blackjack-1.co.uk",
+    "live_date": "2017-08-06T00:00:00"
+  },
+  {
+    "domain": "blackjackonlineplay83.com",
+    "live_date": "2017-08-06T00:00:00"
+  },
+  {
+    "domain": "onlineblackjackformoney19.com",
+    "live_date": "2017-07-18T00:00:00"
+  },
+  {
+    "domain": "reefblackjack.com",
+    "live_date": "2017-07-18T00:00:00"
+  },
+  {
+    "domain": "www.blackjackbuffers.com",
+    "live_date": "2012-10-12T00:10:17"
+  },
+  {
+    "domain": "shopblackjack.com",
+    "live_date": "2010-11-17T00:00:00"
+  },
+  {
+    "domain": "www.shopblackjack.com",
+    "live_date": "2010-11-17T00:00:00"
+  },
+  {
+    "domain": "blackjack inc.",
+    "live_date": "2011-04-19T00:00:00"
+  },
+  {
+    "domain": "www.blackjackinc.com",
+    "live_date": "2011-04-19T00:00:00"
+  },
+  {
+    "domain": "blackjacktirerepair.com",
+    "live_date": "2014-06-05T13:40:49"
+  },
+  {
+    "domain": "www.blackjacktirerepair.com",
+    "live_date": "2014-06-05T13:40:49"
+  },
+  {
+    "domain": "blackjackpromotions.co.uk",
+    "live_date": "2014-02-19T00:00:00"
+  },
+  {
+    "domain": "blackjack.sava.corp",
+    "live_date": "2012-01-02T10:15:17"
+  },
+  {
+    "domain": "blackjackbuffers.com",
+    "live_date": "2012-12-07T02:01:50"
+  },
+  {
+    "domain": "staging.baccarat.com",
+    "live_date": "2025-10-09T00:00:00"
+  },
+  {
+    "domain": "www.staging.baccarat.com",
+    "live_date": "2025-10-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "baccaratrouge540.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "private.baccarat.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "stores.baccarat.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "www.baccaratrouge540.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "www.stores.baccarat.com",
+    "live_date": "2025-03-17T00:00:00"
+  },
+  {
+    "domain": "maison-kurkdjian-baccarat-rouge-540--46639814.cheminsight.de",
+    "live_date": "2024-10-26T00:00:00"
+  },
+  {
+    "domain": "maison-kurkdjian-baccarat-rouge-540--800049577.futuretrack.de",
+    "live_date": "2024-10-10T00:00:00"
+  },
+  {
+    "domain": "baccaratcloud.com",
+    "live_date": "2023-09-12T00:00:00"
+  },
+  {
+    "domain": "baccarat.cn",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.co.jp",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.de",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.fr",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.hk",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.it",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.jp",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.kr",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "baccarat.sg",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "int.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "me.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "sts.baccarat.fr",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "uk.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "us.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.cn",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.co.jp",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.de",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.fr",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.hk",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.it",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.jp",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.kr",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.sg",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.int.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.private.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.uk.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "www.us.baccarat.com",
+    "live_date": "2023-08-09T00:00:00"
+  },
+  {
+    "domain": "studiobaccarat.com",
+    "live_date": "2022-11-05T00:00:00"
+  },
+  {
+    "domain": "www.studiobaccarat.com",
+    "live_date": "2022-11-05T00:00:00"
+  },
+  {
+    "domain": "vpn-ssl.baccaratpro.com",
+    "live_date": "2022-05-04T00:00:00"
+  },
+  {
+    "domain": "baccarat.ae",
+    "live_date": "2022-04-04T00:00:00"
+  },
+  {
+    "domain": "baccarat.qa",
+    "live_date": "2022-04-04T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.ae",
+    "live_date": "2022-04-04T00:00:00"
+  },
+  {
+    "domain": "wwww.baccarat.qa",
+    "live_date": "2022-04-04T00:00:00"
+  },
+  {
+    "domain": "baccarat.ru",
+    "live_date": "2021-05-12T00:00:00"
+  },
+  {
+    "domain": "baccarat-store.kr",
+    "live_date": "2021-05-12T00:00:00"
+  },
+  {
+    "domain": "www.baccarat.ru",
+    "live_date": "2021-05-12T00:00:00"
+  },
+  {
+    "domain": "www.baccarat-store.kr",
+    "live_date": "2021-05-12T00:00:00"
+  },
+  {
+    "domain": "baccarat inc.",
+    "live_date": "2020-08-25T00:00:00"
+  },
+  {
+    "domain": "thebaccaratexperts.com",
+    "live_date": "2010-06-17T19:55:34"
+  },
+  {
+    "domain": "www.thebaccaratexperts.com",
+    "live_date": "2010-06-17T19:55:34"
+  },
+  {
+    "domain": "baccarat s.a.",
+    "live_date": "2007-05-04T00:00:00"
+  },
+  {
+    "domain": "www.baccaratpro.com",
+    "live_date": "2007-05-04T00:00:00"
+  },
+  {
+    "domain": "baccarathotels.com",
+    "live_date": "2017-07-04T00:00:00"
+  },
+  {
+    "domain": "sh baccarat license holdings, l.l.c",
+    "live_date": "2017-07-04T00:00:00"
+  },
+  {
+    "domain": "www.baccarathotels.com",
+    "live_date": "2017-07-04T00:00:00"
+  },
+  {
+    "domain": "cn.baccarat.com",
+    "live_date": "2012-11-05T13:55:05"
+  },
+  {
+    "domain": "de.baccarat.com",
+    "live_date": "2012-11-05T13:55:05"
+  },
+  {
+    "domain": "fr.baccarat.com",
+    "live_date": "2012-11-05T13:55:05"
+  },
+  {
+    "domain": "it.baccarat.com",
+    "live_date": "2012-11-05T13:55:05"
+  },
+  {
+    "domain": "jp.baccarat.com",
+    "live_date": "2012-11-05T13:55:05"
+  },
+  {
+    "domain": "sportsbook-sw.com",
+    "live_date": "2026-01-07T00:00:00"
+  },
+  {
+    "domain": "ww25.racing-horse-fanduel-sportsbook--98.hamdah.shop",
+    "live_date": "2025-12-29T09:44:36"
+  },
+  {
+    "domain": "www.ww38.racing-horse-fanduel-sportsbook--98.hamdah.shop",
+    "live_date": "2025-12-24T04:52:47"
+  },
+  {
+    "domain": "ww38.racing-horse-fanduel-sportsbook--98.hamdah.shop",
+    "live_date": "2025-12-18T13:54:09"
+  },
+  {
+    "domain": "ww16.racing-horse-fanduel-sportsbook--98.hamdah.shop",
+    "live_date": "2025-12-04T03:48:49"
+  },
+  {
+    "domain": "ww17.racing-horse-fanduel-sportsbook--98.hamdah.shop",
+    "live_date": "2025-11-04T03:44:26"
+  },
+  {
+    "domain": "casino-sportsbook--fanduel-311.el-bez.shop",
+    "live_date": "2025-10-06T23:56:06"
+  },
+  {
+    "domain": "sportsbook-master--www.wildz.com",
+    "live_date": "2025-09-28T07:43:47"
+  },
+  {
+    "domain": "sportsbook-master--www.wildz.de",
+    "live_date": "2025-09-28T07:43:41"
+  },
+  {
+    "domain": "sports-887-broken-design-for-sportsbook-rewards--www.wildz.de",
+    "live_date": "2025-08-15T09:31:22"
+  },
+  {
+    "domain": "sports-887-broken-design-for-sportsbook-rewards--www.wildz.com",
+    "live_date": "2025-08-15T09:29:16"
+  },
+  {
+    "domain": "sportsbook555.com",
+    "live_date": "2021-09-17T00:00:00"
+  },
+  {
+    "domain": "www.sportsbook555.com",
+    "live_date": "2021-09-17T00:00:00"
+  },
+  {
+    "domain": "www.sportsbook.com.au",
+    "live_date": "2007-06-14T00:00:00"
+  },
+  {
+    "domain": "sasportsbook.com",
+    "live_date": "2015-06-03T00:00:00"
+  },
+  {
+    "domain": "sa sportsbook (pty) ltd.",
+    "live_date": "2015-06-03T00:00:00"
+  },
+  {
+    "domain": "www.sasportsbook.com",
+    "live_date": "2015-06-03T00:00:00"
+  },
+  {
+    "domain": "www.sasportsbook.co.za",
+    "live_date": "2015-06-03T00:00:00"
+  },
+  {
+    "domain": "mobile.sportsbook-uk.com",
+    "live_date": "2012-07-23T00:00:00"
+  },
+  {
+    "domain": "gambling--directory.com",
+    "live_date": "2026-03-02T22:35:49"
+  },
+  {
+    "domain": "www.gambling--directory.com",
+    "live_date": "2026-03-02T22:35:49"
+  },
+  {
+    "domain": "gambling-cookie--gambling-cookie.europe-west4.hosted.app",
+    "live_date": "2026-02-06T19:28:54"
+  },
+  {
+    "domain": "haralab-gambling--haralab-gambling.us-east4.hosted.app",
+    "live_date": "2026-02-01T09:36:07"
+  },
+  {
+    "domain": "gambling--strategies.com",
+    "live_date": "2026-01-22T23:06:34"
+  },
+  {
+    "domain": "www.gambling--strategies.com",
+    "live_date": "2026-01-22T23:06:34"
+  },
+  {
+    "domain": "secure.gamblingcommission.gov.uk",
+    "live_date": "2025-12-18T00:00:00"
+  },
+  {
+    "domain": "sports-gambling-illegal-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-22T03:07:59"
+  },
+  {
+    "domain": "gambling-exclusion-de-de--6480969.ferienhaus-duemmer.de",
+    "live_date": "2025-11-19T00:00:00"
+  },
+  {
+    "domain": "online-gambling-addiction-de-de--15672490.kosmetik-stralsund.de",
+    "live_date": "2025-11-17T02:36:30"
+  },
+  {
+    "domain": "radio-1-gambling-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-14T03:46:16"
+  },
+  {
+    "domain": "gambling--online.cgexpo.com",
+    "live_date": "2025-11-08T12:22:28"
+  },
+  {
+    "domain": "online-gambling--betting-market-8.walkto.ca",
+    "live_date": "2025-10-06T07:28:07"
+  },
+  {
+    "domain": "free-slots-gambling-games-de-de--870203811.printrepair.de",
+    "live_date": "2025-08-28T00:00:00"
+  },
+  {
+    "domain": "www.radio-1-gambling-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-08-28T07:07:50"
+  },
+  {
+    "domain": "gambling-machine-raid-in-georgia-de-de--31352932.wingforum.de",
+    "live_date": "2025-08-24T00:00:00"
+  },
+  {
+    "domain": "gambling-zion-de-de--113633705.wingforum.de",
+    "live_date": "2025-08-17T00:00:00"
+  },
+  {
+    "domain": "internet-gambling-germany-de-de--966121092.borsan.de",
+    "live_date": "2025-08-15T00:00:00"
+  },
+  {
+    "domain": "payday-2-gambling-de-de--5642742.printrepair.de",
+    "live_date": "2025-07-15T00:00:00"
+  },
+  {
+    "domain": "gambling-poker-sites-online-de-de--14707347.borsan.de",
+    "live_date": "2025-07-11T00:00:00"
+  },
+  {
+    "domain": "john-r-gambling-de-de--5642742.printrepair.de",
+    "live_date": "2025-07-07T00:00:00"
+  },
+  {
+    "domain": "online-gambling-help-uk-de-de--456768428.borsan.de",
+    "live_date": "2025-06-27T00:00:00"
+  },
+  {
+    "domain": "online-gambling-virginia-laws-de-de--5642742.printrepair.de",
+    "live_date": "2025-06-26T00:00:00"
+  },
+  {
+    "domain": "casino-gambling-by-jerry-patterson-de-de--308010892.borsan.de",
+    "live_date": "2025-06-21T00:00:00"
+  },
+  {
+    "domain": "quebec-online-gambling-laws-de-de--797598112.borsan.de",
+    "live_date": "2025-06-18T00:00:00"
+  },
+  {
+    "domain": "crown-casino-perth-online-gambling-de-de--639543836.borsan.de",
+    "live_date": "2025-06-15T00:00:00"
+  },
+  {
+    "domain": "professional-gambling-games-de-de--226711341.borsan.de",
+    "live_date": "2025-06-13T00:00:00"
+  },
+  {
+    "domain": "are-online-gambling-sites-rigged-de-de--14707347.borsan.de",
+    "live_date": "2025-05-24T00:00:00"
+  },
+  {
+    "domain": "3sa-gambling-de-de--224480653.printrepair.de",
+    "live_date": "2025-05-19T00:00:00"
+  },
+  {
+    "domain": "gcasa.gamblingcommission.gov.uk",
+    "live_date": "2025-04-28T00:00:00"
+  },
+  {
+    "domain": "group gambling and betting affiliation s.l.",
+    "live_date": "2024-04-30T00:00:00"
+  },
+  {
+    "domain": "gambling-game-with-dominoes-de-de--411998674.printrepair.de",
+    "live_date": "2025-04-04T00:00:00"
+  },
+  {
+    "domain": "yakuza-4-gambling-de-de--5642742.printrepair.de",
+    "live_date": "2025-04-04T00:00:00"
+  },
+  {
+    "domain": "gambling-via-mobile-de-de--44914755.wirbelwind-dortmund.de",
+    "live_date": "2025-01-20T18:20:24"
+  },
+  {
+    "domain": "www.www.sports-gambling-subreddit-de-de--822135332.jasont.de",
+    "live_date": "2024-09-29T00:00:00"
+  },
+  {
+    "domain": "best-online-gambling-sites-nj-de-de--96972621.a-j-a.de",
+    "live_date": "2024-09-22T03:06:11"
+  },
+  {
+    "domain": "www.las-vegas-gambling-stats-de-de--96972621.a-j-a.de",
+    "live_date": "2024-09-20T04:45:38"
+  },
+  {
+    "domain": "gambling-3-de-de--96972621.a-j-a.de",
+    "live_date": "2024-09-02T01:09:34"
+  },
+  {
+    "domain": "las-vegas-gambling-stats-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-19T04:29:37"
+  },
+  {
+    "domain": "store.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-18T00:00:00"
+  },
+  {
+    "domain": "www.dashboard.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-18T00:00:00"
+  },
+  {
+    "domain": "ftp.dashboard.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-18T00:00:00"
+  },
+  {
+    "domain": "gambling-games-ending-in-o-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-16T22:02:18"
+  },
+  {
+    "domain": "cpcontacts.dashboard.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-15T00:00:00"
+  },
+  {
+    "domain": "webdisk.dashboard.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-14T00:00:00"
+  },
+  {
+    "domain": "dashboard.gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-08-07T00:00:00"
+  },
+  {
+    "domain": "free-gambling-rehab-de-de--86312389.borsan.de",
+    "live_date": "2024-07-27T00:00:00"
+  },
+  {
+    "domain": "gambling-senete-de-de--533516398.borsan.de",
+    "live_date": "2024-07-18T00:00:00"
+  },
+  {
+    "domain": "www.sports-gambling-subreddit-de-de--822135332.jasont.de",
+    "live_date": "2024-07-03T00:00:00"
+  },
+  {
+    "domain": "sports-gambling-subreddit-de-de--822135332.jasont.de",
+    "live_date": "2024-07-03T00:00:00"
+  },
+  {
+    "domain": "mobile-online-gambling-games-de-de--50776.jasont.de",
+    "live_date": "2024-07-02T00:00:00"
+  },
+  {
+    "domain": "insidegambling.com.au",
+    "live_date": "2023-02-22T00:00:00"
+  },
+  {
+    "domain": "www.insidegambling.com.au",
+    "live_date": "2023-02-22T00:00:00"
+  },
+  {
+    "domain": "jobs.gamblingcommission.gov.uk",
+    "live_date": "2022-06-30T10:27:22"
+  },
+  {
+    "domain": "www.jobs.gamblingcommission.gov.uk",
+    "live_date": "2022-06-30T10:27:22"
+  },
+  {
+    "domain": "cpanel.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "cpcalendars.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "cpcontacts.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "gambling--strategies.com.madaboutsquash.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "mail.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "webdisk.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "webmail.gambling--strategies.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "www.gambling--strategies.com.madaboutsquash.com",
+    "live_date": "2020-12-16T00:00:00"
+  },
+  {
+    "domain": "p-content.gambling-malta.com",
+    "live_date": "2017-11-27T00:00:00"
+  },
+  {
+    "domain": "the national council on problem gambling, inc.",
+    "live_date": "2007-03-15T20:11:04"
+  },
+  {
+    "domain": "www.ncpgambling.org",
+    "live_date": "2007-03-15T20:11:04"
+  },
+  {
+    "domain": "courses.problemgambling.ca",
+    "live_date": "2008-07-10T00:00:00"
+  },
+  {
+    "domain": "gambling--club.com",
+    "live_date": "2019-11-16T00:00:00"
+  },
+  {
+    "domain": "www.gambling--club.com",
+    "live_date": "2019-04-23T00:00:00"
+  },
+  {
+    "domain": "careers.gamblingcommission.gov.uk",
+    "live_date": "2018-08-25T00:14:18"
+  },
+  {
+    "domain": "www.careers.gamblingcommission.gov.uk",
+    "live_date": "2018-08-25T00:14:18"
+  },
+  {
+    "domain": "gambling recovery ministries interfaith special projects, inc.",
+    "live_date": "2018-07-02T00:00:00"
+  },
+  {
+    "domain": "responsiblegambling.vic.gov.au",
+    "live_date": "2017-11-01T00:00:00"
+  },
+  {
+    "domain": "mail.gamblingresearch.org",
+    "live_date": "2011-07-26T00:00:00"
+  },
+  {
+    "domain": "the new york council on problem gambling, inc.",
+    "live_date": "2015-05-29T00:00:00"
+  },
+  {
+    "domain": "webmail.nyproblemgambling.org",
+    "live_date": "2015-05-29T00:00:00"
+  },
+  {
+    "domain": "gambling--games.co.uk",
+    "live_date": "2015-12-05T00:00:00"
+  },
+  {
+    "domain": "onlinegambling-1.com",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "online--gambling--sites.co.uk",
+    "live_date": "2015-11-14T00:00:00"
+  },
+  {
+    "domain": "gambling--online.co.uk",
+    "live_date": "2015-10-25T00:00:00"
+  },
+  {
+    "domain": "gambling--sites.co.uk",
+    "live_date": "2015-10-25T00:00:00"
+  },
+  {
+    "domain": "e gambling montenegro d.o.o.",
+    "live_date": "2015-05-13T00:00:00"
+  },
+  {
+    "domain": "online.e-gambling.me",
+    "live_date": "2015-05-13T00:00:00"
+  },
+  {
+    "domain": "betting-tracker-backend--bettingtracker-92bce.europe-west4.hosted.app",
+    "live_date": "2026-03-04T18:03:18"
+  },
+  {
+    "domain": "fantasy-betting--fantasy-betting-eb374.us-central1.hosted.app",
+    "live_date": "2026-02-21T10:55:50"
+  },
+  {
+    "domain": "betting--online.biz",
+    "live_date": "2026-02-16T14:59:43"
+  },
+  {
+    "domain": "football-betting-odds-betfred---357039.congopetrole.fr",
+    "live_date": "2026-01-27T06:16:29"
+  },
+  {
+    "domain": "online-betting-victoria-de-de--798164518.kosmetik-stralsund.de",
+    "live_date": "2026-01-09T00:00:00"
+  },
+  {
+    "domain": "online-betting-malta-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2026-01-09T00:00:00"
+  },
+  {
+    "domain": "horse-betting-show-de-de--15672490.kosmetik-stralsund.de",
+    "live_date": "2026-01-09T00:00:00"
+  },
+  {
+    "domain": "ccw--betting-system--dario.coder.34-40-79-88.nip.io",
+    "live_date": "2026-01-07T09:33:18"
+  },
+  {
+    "domain": "code-server--betting-system--dario.coder.34-40-79-88.nip.io",
+    "live_date": "2026-01-07T09:33:11"
+  },
+  {
+    "domain": "ww16.real-casino-sports-leovegas-betting-money--691.hamdah.shop",
+    "live_date": "2025-12-29T12:50:38"
+  },
+  {
+    "domain": "bettingsites.ltd.uk",
+    "live_date": "2025-12-17T00:00:00"
+  },
+  {
+    "domain": "ww38.real-casino-sports-leovegas-betting-money--691.hamdah.shop",
+    "live_date": "2025-12-16T15:44:41"
+  },
+  {
+    "domain": "www.ww25.real-casino-sports-leovegas-betting-money--691.hamdah.shop",
+    "live_date": "2025-12-15T06:17:43"
+  },
+  {
+    "domain": "magicbetting.be",
+    "live_date": "2025-12-10T00:00:00"
+  },
+  {
+    "domain": "betting-against-companies-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-21T06:45:38"
+  },
+  {
+    "domain": "betting-online-sports-de-de--796906240.kosmetik-stralsund.de",
+    "live_date": "2025-11-19T05:46:29"
+  },
+  {
+    "domain": "www.betting-online-sports-de-de--796906240.kosmetik-stralsund.de",
+    "live_date": "2025-11-19T04:08:57"
+  },
+  {
+    "domain": "sports-betting-free-picks-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-17T05:35:19"
+  },
+  {
+    "domain": "www.horse-betting-show-de-de--15672490.kosmetik-stralsund.de",
+    "live_date": "2025-11-16T07:15:36"
+  },
+  {
+    "domain": "uk-betting-eurovision-de-de--798164518.kosmetik-stralsund.de",
+    "live_date": "2025-11-15T07:43:21"
+  },
+  {
+    "domain": "betting-tipster-site-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-15T05:01:20"
+  },
+  {
+    "domain": "best-betting-systems-uk-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-14T23:38:35"
+  },
+  {
+    "domain": "www.online-betting-malta-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-14T06:47:36"
+  },
+  {
+    "domain": "betting-exchange-multiples-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-11-14T01:25:58"
+  },
+  {
+    "domain": "ww25.real-casino-sports-leovegas-betting-money--691.hamdah.shop",
+    "live_date": "2025-11-08T14:46:12"
+  },
+  {
+    "domain": "www.football-betting-odds-betfred---357039.congopetrole.fr",
+    "live_date": "2025-10-22T05:56:26"
+  },
+  {
+    "domain": "free-betting-sign-up-offers-de-de--5642742.printrepair.de",
+    "live_date": "2025-10-18T00:00:00"
+  },
+  {
+    "domain": "www.betting-tipster-site-de-de--78007419.kosmetik-stralsund.de",
+    "live_date": "2025-09-26T06:11:52"
+  },
+  {
+    "domain": "lugas-api.netxbetting.com",
+    "live_date": "2025-09-10T12:44:49"
+  },
+  {
+    "domain": "betting-sites-cricket-de-de--823474743.printrepair.de",
+    "live_date": "2025-09-05T00:00:00"
+  },
+  {
+    "domain": "greenvestbetting.com",
+    "live_date": "2025-09-01T00:00:00"
+  },
+  {
+    "domain": "www.greenvestbetting.com",
+    "live_date": "2025-09-01T00:00:00"
+  },
+  {
+    "domain": "www.uk-betting-eurovision-de-de--798164518.kosmetik-stralsund.de",
+    "live_date": "2025-09-01T06:47:56"
+  },
+  {
+    "domain": "best-u-s-sports-betting-sites-de-de--263872798.borsan.de",
+    "live_date": "2025-08-17T00:00:00"
+  },
+  {
+    "domain": "betting-exchange-in-asia-de-de--308010892.borsan.de",
+    "live_date": "2025-08-16T00:00:00"
+  },
+  {
+    "domain": "online-betting-with-liberty-reserve-de-de--14707347.borsan.de",
+    "live_date": "2025-08-15T00:00:00"
+  },
+  {
+    "domain": "online-betting-virginia-de-de--5642742.printrepair.de",
+    "live_date": "2025-08-02T00:00:00"
+  },
+  {
+    "domain": "betting-bangarraju-online-movie-de-de--14707347.borsan.de",
+    "live_date": "2025-06-30T00:00:00"
+  },
+  {
+    "domain": "sports-spread-betting-uk-de-de--14707347.borsan.de",
+    "live_date": "2025-06-21T00:00:00"
+  },
+  {
+    "domain": "online-sports-betting-western-union-de-de--42196773.borsan.de",
+    "live_date": "2025-06-21T00:00:00"
+  },
+  {
+    "domain": "japanese-betting-website-de-de--14707347.borsan.de",
+    "live_date": "2025-06-20T00:00:00"
+  },
+  {
+    "domain": "betting-systems-horse-racing-de-de--14707347.borsan.de",
+    "live_date": "2025-06-07T00:00:00"
+  },
+  {
+    "domain": "betting.gg",
+    "live_date": "2025-05-21T00:00:00"
+  },
+  {
+    "domain": "www.betting.gg",
+    "live_date": "2025-05-21T00:00:00"
+  },
+  {
+    "domain": "types-of-horse-betting-wagers-de-de--901760066.printrepair.de",
+    "live_date": "2025-05-21T00:00:00"
+  },
+  {
+    "domain": "betting-sites-for-under-18-de-de--954898821.printrepair.de",
+    "live_date": "2025-05-10T00:00:00"
+  },
+  {
+    "domain": "betting-websites-welcome-bonus-de-de--5642742.printrepair.de",
+    "live_date": "2025-05-05T00:00:00"
+  },
+  {
+    "domain": "betting-exchanges-in-spain-de-de--5642742.printrepair.de",
+    "live_date": "2025-04-25T00:00:00"
+  },
+  {
+    "domain": "bettingpromotion.com",
+    "live_date": "2024-06-06T00:00:00"
+  },
+  {
+    "domain": "uk-betting-stores-de-de--5642742.printrepair.de",
+    "live_date": "2025-04-18T00:00:00"
+  },
+  {
+    "domain": "www.bettingsites.ltd.uk",
+    "live_date": "2025-03-19T00:00:00"
+  },
+  {
+    "domain": "sports-betting-espn-de-de--469827831.knusperhaeuschen-pogeez.de",
+    "live_date": "2024-11-26T19:18:38"
+  },
+  {
+    "domain": "horse-betting-online-new-jersey-de-de--96972621.a-j-a.de",
+    "live_date": "2024-09-01T16:37:44"
+  },
+  {
+    "domain": "horse-racing-betting-box-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-31T03:08:59"
+  },
+  {
+    "domain": "horse-betting-gift-vouchers-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-25T02:19:22"
+  },
+  {
+    "domain": "www.covers-betting-website-de-de--288567008.borsan.de",
+    "live_date": "2024-08-18T00:00:00"
+  },
+  {
+    "domain": "top-betting-sites-in-asia-de-de--96972621.a-j-a.de",
+    "live_date": "2024-08-17T05:28:00"
+  },
+  {
+    "domain": "www.betting-shops-colchester-de-de--148026703.jasont.de",
+    "live_date": "2024-08-17T00:00:00"
+  },
+  {
+    "domain": "www.sports-betting-forum-service-plays-de-de--25135353.jasont.de",
+    "live_date": "2024-08-07T00:00:00"
+  },
+  {
+    "domain": "sports-betting-forum-service-plays-de-de--25135353.jasont.de",
+    "live_date": "2024-08-05T00:00:00"
+  },
+  {
+    "domain": "betting-shops-dublin-de-de--139657580.borsan.de",
+    "live_date": "2024-07-15T00:00:00"
+  },
+  {
+    "domain": "ipl-betting-online-australia-de-de--535077268.borsan.de",
+    "live_date": "2024-07-12T00:00:00"
+  },
+  {
+    "domain": "does-rivers-casino-have-sports-betting-de-de--46784472.borsan.de",
+    "live_date": "2024-07-12T00:00:00"
+  },
+  {
+    "domain": "betting-companies-in-italy-de-de--492555162.jasont.de",
+    "live_date": "2024-07-09T00:00:00"
+  },
+  {
+    "domain": "covers-betting-website-de-de--288567008.borsan.de",
+    "live_date": "2024-07-04T00:00:00"
+  },
+  {
+    "domain": "betting-shops-colchester-de-de--148026703.jasont.de",
+    "live_date": "2024-06-23T00:00:00"
+  },
+  {
+    "domain": "online-horse-betting-legal-texas-de-de--820977630.borsan.de",
+    "live_date": "2024-06-09T00:00:00"
+  },
+  {
+    "domain": "betting-shops-bedford-de-de--14707347.borsan.de",
+    "live_date": "2024-06-07T00:00:00"
+  },
+  {
+    "domain": "best-betting-site-for-cash-out-de-de--14707347.borsan.de",
+    "live_date": "2024-06-01T00:00:00"
+  },
+  {
+    "domain": "online-sports-betting-casino-de-de--14707347.borsan.de",
+    "live_date": "2024-05-30T00:00:00"
+  },
+  {
+    "domain": "sports-betting-industry-de-de--14707347.borsan.de",
+    "live_date": "2024-05-30T00:00:00"
+  },
+  {
+    "domain": "top-sports-betting-countries-de-de--14707347.borsan.de",
+    "live_date": "2024-05-12T00:00:00"
+  },
+  {
+    "domain": "www.betting--online.biz",
+    "live_date": "2023-12-23T23:10:16"
+  },
+  {
+    "domain": "betting--online.ru",
+    "live_date": "2023-09-27T00:18:24"
+  },
+  {
+    "domain": "www.betting--online.ru",
+    "live_date": "2023-09-27T00:18:24"
+  },
+  {
+    "domain": "magicbetting.nl",
+    "live_date": "2021-08-13T10:23:54"
+  },
+  {
+    "domain": "magic betting nl b.v.",
+    "live_date": "2021-08-13T10:23:54"
+  },
+  {
+    "domain": "betting@bue-service.de",
+    "live_date": "2010-09-24T05:09:17"
+  },
+  {
+    "domain": "www.betting2000.it",
+    "live_date": "2006-04-07T00:00:00"
+  },
+  {
+    "domain": "www.goodsportsbetting.com",
+    "live_date": "2006-01-27T00:00:00"
+  },
+  {
+    "domain": "sports betting japan corp.",
+    "live_date": "2008-10-01T07:35:03"
+  },
+  {
+    "domain": "netx betting ltd.",
+    "live_date": "2007-03-13T13:35:25"
+  },
+  {
+    "domain": "www.brucebetting.com",
+    "live_date": "2008-07-07T00:00:00"
+  },
+  {
+    "domain": "betting shop services ltd.",
+    "live_date": "2009-03-31T00:00:00"
+  },
+  {
+    "domain": "www.bettingshopservices.com",
+    "live_date": "2009-03-31T00:00:00"
+  },
+  {
+    "domain": "www2.bettingworld.co.za",
+    "live_date": "2006-11-21T00:00:00"
+  },
+  {
+    "domain": "admintools.globalbettingexchange.com",
+    "live_date": "2009-02-03T00:00:00"
+  },
+  {
+    "domain": "admin.globalbettingexchange.com",
+    "live_date": "2010-03-25T00:00:00"
+  },
+  {
+    "domain": "italian betting s.r.l.",
+    "live_date": "2007-02-16T00:00:00"
+  },
+  {
+    "domain": "royal betting solutions s.a.s.",
+    "live_date": "2019-04-26T16:06:28"
+  },
+  {
+    "domain": "doxxbet sport betting nigeria ltd.",
+    "live_date": "2018-12-12T00:00:00"
+  },
+  {
+    "domain": "worldsportsbetting.com",
+    "live_date": "2017-05-17T00:00:00"
+  },
+  {
+    "domain": "bettingworld.co.za",
+    "live_date": "2017-06-27T00:00:00"
+  },
+  {
+    "domain": "www.bettingworld.co.za",
+    "live_date": "2017-06-27T00:00:00"
+  },
+  {
+    "domain": "info@sb-betting.com",
+    "live_date": "2015-01-30T15:08:29"
+  },
+  {
+    "domain": "sb betting software s.a.",
+    "live_date": "2015-01-30T15:08:29"
+  },
+  {
+    "domain": "energybetting.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "www.energybetting.com",
+    "live_date": "2017-05-16T00:00:00"
+  },
+  {
+    "domain": "bettinggods.com",
+    "live_date": "2017-04-25T13:29:00"
+  },
+  {
+    "domain": "mail.bettinggods.com",
+    "live_date": "2017-04-25T13:29:00"
+  },
+  {
+    "domain": "members.bettinggods.com",
+    "live_date": "2017-04-25T13:29:00"
+  },
+  {
+    "domain": "vip.bettinggods.com",
+    "live_date": "2017-04-25T13:29:00"
+  },
+  {
+    "domain": "www.bettinggods.com",
+    "live_date": "2017-04-25T13:29:00"
+  },
+  {
+    "domain": "swucks.online-sports-betting--gambling.com",
+    "live_date": "2017-04-15T00:00:00"
+  },
+  {
+    "domain": "www.swucks.online-sports-betting--gambling.com",
+    "live_date": "2017-04-15T00:00:00"
+  },
+  {
+    "domain": "betting sport madrid s.a.",
+    "live_date": "2013-03-01T12:41:45"
+  },
+  {
+    "domain": "autodiscover.roarbetting.com",
+    "live_date": "2012-04-10T00:00:00"
+  },
+  {
+    "domain": "rbgbsrv01.roarbetting.local",
+    "live_date": "2012-04-10T00:00:00"
+  },
+  {
+    "domain": "remote.roarbetting.com",
+    "live_date": "2012-04-10T00:00:00"
+  },
+  {
+    "domain": "webmail.roarbetting.com",
+    "live_date": "2012-04-10T00:00:00"
+  },
+  {
+    "domain": "betting and gaming ltd.",
+    "live_date": "2013-01-28T00:00:00"
+  },
+  {
+    "domain": "nordic betting ltd.",
+    "live_date": "2011-06-21T19:36:35"
+  },
+  {
+    "domain": "betting promotion ltd.",
+    "live_date": "2012-04-29T00:00:00"
+  },
+  {
+    "domain": "globalbettingexchange.com",
+    "live_date": "2012-03-21T00:00:00"
+  },
+  {
+    "domain": "matchedbettingadvice.co.uk",
+    "live_date": "2016-04-13T00:00:00"
+  },
+  {
+    "domain": "www.matchedbettingadvice.co.uk",
+    "live_date": "2016-04-13T00:00:00"
+  },
+  {
+    "domain": "marvel-betting.com",
+    "live_date": "2016-02-23T00:00:00"
+  },
+  {
+    "domain": "www.marvel-betting.com",
+    "live_date": "2016-02-23T00:00:00"
+  },
+  {
+    "domain": "mail.bettingjobs.com",
+    "live_date": "2009-10-02T00:00:00"
+  },
+  {
+    "domain": "www.mail.bettingjobs.com",
+    "live_date": "2009-10-02T00:00:00"
+  },
+  {
+    "domain": "betting world (pty) ltd.",
+    "live_date": "2015-06-18T00:00:00"
+  },
+  {
+    "domain": "bigmikebetting.co.uk",
+    "live_date": "2011-03-30T19:19:45"
+  },
+  {
+    "domain": "www.bigmikebetting.co.uk",
+    "live_date": "2011-03-30T19:19:45"
+  }
+]
