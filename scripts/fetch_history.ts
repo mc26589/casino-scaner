@@ -5,8 +5,12 @@
 import fs from 'fs';
 import path from 'path';
 
-// Using a limited set of the most important keywords to avoid timing out the crt.sh database
-const KEYWORDS = ['casino', 'poker', 'roulette', 'blackjack', 'baccarat', 'sportsbook', 'gambling', 'betting'];
+// Expanded gambling-related keywords
+const KEYWORDS = [
+    'casino', 'poker', 'roulette', 'blackjack', 'baccarat', 'sportsbook',
+    'gambling', 'betting', 'igaming', 'jackpot', 'lotto', 'lottery',
+    'slot', 'slots', 'bet', 'bets', 'wager', 'croupier'
+];
 
 interface DomainInfo {
     domain: string;
@@ -17,6 +21,9 @@ async function fetchHistoricalData() {
     console.log('Starting historical data fetch from crt.sh...');
     const results = new Map<string, string>(); // domain -> date
     const outPath = path.join(process.cwd(), 'historical_domains.json');
+
+    const oneYearAgo = new Date();
+    oneYearAgo.setFullYear(oneYearAgo.getFullYear() - 1);
 
     for (const keyword of KEYWORDS) {
         console.log(`Fetching domains containing '${keyword}'...`);
@@ -35,21 +42,27 @@ async function fetchHistoricalData() {
             let count = 0;
             for (const entry of data) {
                 if (entry.name_value && entry.not_before) {
-                    const domains = entry.name_value.split('\n');
-                    for (let d of domains) {
-                        d = d.replace('*.', '').toLowerCase();
-                        // Only add if not seen or if this one is older/newer? 
-                        // Usually we want the first time it was seen.
-                        if (!results.has(d)) {
-                            results.set(d, entry.not_before);
-                            count++;
+                    const certDate = new Date(entry.not_before);
+                    // Only include domains from the last year
+                    if (certDate >= oneYearAgo) {
+                        const domains = entry.name_value.split('\n');
+                        for (let d of domains) {
+                            d = d.replace('*.', '').toLowerCase();
+                            // Don't want extremely long or non-domain strings
+                            if (d.includes(' ') || d.length > 100) continue;
+
+                            if (!results.has(d)) {
+                                results.set(d, entry.not_before);
+                                count++;
+                            }
                         }
                     }
                 }
             }
-            console.log(`Added ${count} unique domains for '${keyword}'.`);
+            console.log(`Added ${count} unique domains for '${keyword}' (within last year).`);
 
-            await new Promise(resolve => setTimeout(resolve, 2000));
+            // Be nice to crt.sh
+            await new Promise(resolve => setTimeout(resolve, 3000));
         } catch (error) {
             console.error(`Error fetching for keyword ${keyword}:`, error);
         }
@@ -59,8 +72,10 @@ async function fetchHistoricalData() {
         domain,
         live_date
     }));
+
+    // overwrite the json file entirely
     fs.writeFileSync(outPath, JSON.stringify(finalArray, null, 2));
-    console.log(`Finished. Saved ${finalArray.length} unique historical domains to ${outPath}`);
+    console.log(`Finished. Saved ${finalArray.length} unique historical domains (last 1 year) to ${outPath}`);
 }
 
 fetchHistoricalData();

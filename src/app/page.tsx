@@ -10,6 +10,9 @@ interface CaughtDomain {
   registrar?: string;
   registrantName?: string;
   registrantEmail?: string;
+  platform?: string;
+  license?: string;
+  providers?: string;
   affiliateLink?: string;
 }
 
@@ -453,6 +456,12 @@ export default function Home() {
                           onChange={(e) => handleColumnFilterChange('registrantEmail', e.target.value)}
                         />
                       </th>
+                      <th className="px-6 py-4">
+                        Platform
+                      </th>
+                      <th className="px-6 py-4">
+                        License
+                      </th>
                       <th className="px-6 py-4 text-center">
                         Affiliate
                       </th>
@@ -460,41 +469,60 @@ export default function Home() {
                   </thead>
                   <tbody className="divide-y divide-gray-800">
                     {isLoadingDb ? (
-                    ): processedDbDomains.length > 0 ? (
+                      <tr><td colSpan={7} className="px-6 py-16 text-center text-gray-500 font-mono tracking-widest animate-pulse">SYNCHRONIZING WITH GOOGLE SHEETS...</td></tr>
+                    ) : processedDbDomains.length > 0 ? (
                       processedDbDomains.map((item, index) => (
-                    <tr key={index} className="hover:bg-emerald-500/5 transition-colors group">
-                      <td className="px-6 py-4">
-                        <a
-                          href={`https://${item.domain}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-semibold text-emerald-400 font-mono tracking-tight hover:text-emerald-300 hover:underline decoration-emerald-500/30 underline-offset-4 transition-all"
-                        >
-                          {item.domain}
-                        </a>
-                      </td>
-                      <td className="px-6 py-4 text-gray-400 font-mono">{item.dateLive}</td>
-                      <td className="px-6 py-4 text-gray-300">{item.registrar}</td>
-                      <td className="px-6 py-4 text-gray-500 font-mono text-xs">{item.registrantEmail}</td>
-                      <td className="px-6 py-4 text-center">
-                        {item.affiliateLink ? (
-                          <a
-                            href={item.affiliateLink}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1 px-2 py-1 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/30 rounded-lg text-xs transition-colors"
-                            title={item.affiliateLink}
-                          >
-                            🤝 Link
-                          </a>
-                        ) : (
-                          <span className="text-gray-700">—</span>
-                        )}
-                      </td>
-                    </tr>
-                    ))
+                        <tr key={index} className="hover:bg-emerald-500/5 transition-colors group">
+                          <td className="px-6 py-4">
+                            <a
+                              href={`https://${item.domain}`}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-semibold text-emerald-400 font-mono tracking-tight hover:text-emerald-300 hover:underline decoration-emerald-500/30 underline-offset-4 transition-all"
+                            >
+                              {item.domain}
+                            </a>
+                          </td>
+                          <td className="px-6 py-4 text-gray-400 font-mono">{item.dateLive}</td>
+                          <td className="px-6 py-4 text-gray-300">{item.registrar}</td>
+                          <td className="px-6 py-4 text-gray-500 font-mono text-xs">{item.registrantEmail}</td>
+                          <td className="px-6 py-4">
+                            {item.platform ? (
+                              <span className="px-2 py-1 bg-purple-500/10 text-purple-400 border border-purple-500/30 rounded-lg text-xs font-medium">
+                                {item.platform}
+                              </span>
+                            ) : (
+                              <span className="text-gray-700">—</span>
+                            )}
+                          </td>
+                          <td className="px-6 py-4">
+                            {item.license ? (
+                              <span className="px-2 py-1 bg-amber-500/10 text-amber-400 border border-amber-500/30 rounded-lg text-xs font-medium">
+                                {item.license}
+                              </span>
+                            ) : (
+                              <span className="text-gray-700">—</span>
+                            )}
+                          </td>
+                          <td className="px-6 py-4 text-center">
+                            {item.affiliateLink ? (
+                              <a
+                                href={item.affiliateLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1 px-2 py-1 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/30 rounded-lg text-xs transition-colors"
+                                title={item.affiliateLink}
+                              >
+                                🤝 Link
+                              </a>
+                            ) : (
+                              <span className="text-gray-700">—</span>
+                            )}
+                          </td>
+                        </tr>
+                      ))
                     ) : (
-                    <tr><td colSpan={5} className="px-6 py-16 text-center text-gray-600 italic">No matching records found.</td></tr>
+                      <tr><td colSpan={7} className="px-6 py-16 text-center text-gray-600 italic">No matching records found.</td></tr>
                     )}
                   </tbody>
                 </table>

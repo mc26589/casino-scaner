@@ -33,6 +33,9 @@ export async function GET() {
             registrar: row.get('Registrar') || 'N/A',
             registrantName: row.get('Registrant Name') || 'N/A',
             registrantEmail: row.get('Registrant Email') || 'N/A',
+            platform: row.get('Platform') || '',
+            license: row.get('License') || '',
+            providers: row.get('Providers') || '',
             affiliateLink: row.get('Affiliate Link') || ''
         }));
 
