@@ -32,7 +32,8 @@ export async function GET() {
             dateLive: row.get('DateLive'),
             registrar: row.get('Registrar') || 'N/A',
             registrantName: row.get('Registrant Name') || 'N/A',
-            registrantEmail: row.get('Registrant Email') || 'N/A'
+            registrantEmail: row.get('Registrant Email') || 'N/A',
+            affiliateLink: row.get('Affiliate Link') || ''
         }));
 
         // Return descending by timestamp (newest first) 

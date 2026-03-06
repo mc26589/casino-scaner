@@ -10,6 +10,7 @@ interface CaughtDomain {
   registrar?: string;
   registrantName?: string;
   registrantEmail?: string;
+  affiliateLink?: string;
 }
 
 // CertStream message interface based on official structure
@@ -33,6 +34,10 @@ export default function Home() {
   const [isCleaning, setIsCleaning] = useState(false);
   const [isConnected, setIsConnected] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+
+  // Streaming sync state
+  const [isSyncing, setIsSyncing] = useState(false);
+  const [syncStatus, setSyncStatus] = useState('');
 
   // Database filtering & sorting state
   const [dbSearchQuery, setDbSearchQuery] = useState('');
@@ -145,14 +150,49 @@ export default function Home() {
   };
 
   const syncHistoricalData = async () => {
+    if (isSyncing) return;
+    setIsSyncing(true);
+    setSyncStatus('Initiating sync process...');
+
     try {
-      alert('Historical sync started in background.');
-      const res = await fetch('/api/sync-history', { method: 'POST' });
-      const data = await res.json();
-      alert(data.message || 'Sync complete.');
-      fetchDatabaseDomains();
+      const response = await fetch('/api/sync-history', { method: 'POST' });
+      if (!response.body) throw new Error('No body in response');
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+
+        const chunk = decoder.decode(value, { stream: true });
+        const lines = chunk.split('\n').filter(Boolean);
+
+        for (const line of lines) {
+          try {
+            const data = JSON.parse(line);
+            if (data.type === 'status') {
+              setSyncStatus(data.message);
+            } else if (data.type === 'done') {
+              setSyncStatus(data.message);
+              fetchDatabaseDomains(); // Refresh exactly when done
+            } else if (data.type === 'error') {
+              setSyncStatus('Error: ' + data.message);
+              alert(data.message);
+            }
+          } catch (e) {
+            // Ignore raw parsing errors
+          }
+        }
+      }
     } catch (error) {
       console.error('Error starting sync:', error);
+      setSyncStatus('Failed to start sync process.');
+    } finally {
+      setTimeout(() => {
+        setIsSyncing(false);
+        setSyncStatus('');
+      }, 5000);
     }
   };
 
@@ -248,12 +288,20 @@ export default function Home() {
                 {isConnected ? 'LIVE' : 'DISCONNECTED'}
               </span>
             </div>
-            <button
-              onClick={syncHistoricalData}
-              className="px-4 py-2 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/50 rounded-lg text-sm transition-colors"
-            >
-              Sync Historical (Next 50)
-            </button>
+            <div className="flex flex-col items-end gap-1">
+              <button
+                onClick={syncHistoricalData}
+                disabled={isSyncing}
+                className={`px-4 py-2 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/50 rounded-lg text-sm transition-colors ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
+              >
+                {isSyncing ? 'Syncing...' : 'Sync Historical (Next 15)'}
+              </button>
+              {syncStatus && (
+                <div className="text-xs text-emerald-400/80 font-mono mt-1 max-w-[200px] text-right break-words animate-in fade-in">
+                  {syncStatus}
+                </div>
+              )}
+            </div>
           </div>
         </header>
 
@@ -405,31 +453,48 @@ export default function Home() {
                           onChange={(e) => handleColumnFilterChange('registrantEmail', e.target.value)}
                         />
                       </th>
+                      <th className="px-6 py-4 text-center">
+                        Affiliate
+                      </th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-800">
                     {isLoadingDb ? (
-                      <tr><td colSpan={4} className="px-6 py-16 text-center text-gray-500 font-mono tracking-widest animate-pulse">SYNCHRONIZING WITH GOOGLE SHEETS...</td></tr>
-                    ) : processedDbDomains.length > 0 ? (
+                    ): processedDbDomains.length > 0 ? (
                       processedDbDomains.map((item, index) => (
-                        <tr key={index} className="hover:bg-emerald-500/5 transition-colors group">
-                          <td className="px-6 py-4">
-                            <a
-                              href={`https://${item.domain}`}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="font-semibold text-emerald-400 font-mono tracking-tight hover:text-emerald-300 hover:underline decoration-emerald-500/30 underline-offset-4 transition-all"
-                            >
-                              {item.domain}
-                            </a>
-                          </td>
-                          <td className="px-6 py-4 text-gray-400 font-mono">{item.dateLive}</td>
-                          <td className="px-6 py-4 text-gray-300">{item.registrar}</td>
-                          <td className="px-6 py-4 text-gray-500 font-mono text-xs">{item.registrantEmail}</td>
-                        </tr>
-                      ))
+                    <tr key={index} className="hover:bg-emerald-500/5 transition-colors group">
+                      <td className="px-6 py-4">
+                        <a
+                          href={`https://${item.domain}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-semibold text-emerald-400 font-mono tracking-tight hover:text-emerald-300 hover:underline decoration-emerald-500/30 underline-offset-4 transition-all"
+                        >
+                          {item.domain}
+                        </a>
+                      </td>
+                      <td className="px-6 py-4 text-gray-400 font-mono">{item.dateLive}</td>
+                      <td className="px-6 py-4 text-gray-300">{item.registrar}</td>
+                      <td className="px-6 py-4 text-gray-500 font-mono text-xs">{item.registrantEmail}</td>
+                      <td className="px-6 py-4 text-center">
+                        {item.affiliateLink ? (
+                          <a
+                            href={item.affiliateLink}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1 px-2 py-1 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/30 rounded-lg text-xs transition-colors"
+                            title={item.affiliateLink}
+                          >
+                            🤝 Link
+                          </a>
+                        ) : (
+                          <span className="text-gray-700">—</span>
+                        )}
+                      </td>
+                    </tr>
+                    ))
                     ) : (
-                      <tr><td colSpan={4} className="px-6 py-16 text-center text-gray-600 italic">No matching records found.</td></tr>
+                    <tr><td colSpan={5} className="px-6 py-16 text-center text-gray-600 italic">No matching records found.</td></tr>
                     )}
                   </tbody>
                 </table>
