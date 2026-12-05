@@ -41,6 +41,7 @@ export default function Home() {
   // Streaming sync state
   const [isSyncing, setIsSyncing] = useState(false);
   const [syncStatus, setSyncStatus] = useState('');
+  const [syncProgress, setSyncProgress] = useState<{ scanned: number; total: number; added: number; blacklisted: number } | null>(null);
 
   // Database filtering & sorting state
   const [dbSearchQuery, setDbSearchQuery] = useState('');
@@ -156,6 +157,7 @@ export default function Home() {
     if (isSyncing) return;
     setIsSyncing(true);
     setSyncStatus('Initiating sync process...');
+    setSyncProgress(null);
 
     try {
       const response = await fetch('/api/sync-history', { method: 'POST' });
@@ -176,11 +178,16 @@ export default function Home() {
             const data = JSON.parse(line);
             if (data.type === 'status') {
               setSyncStatus(data.message);
+            } else if (data.type === 'progress') {
+              setSyncStatus(data.message);
+              setSyncProgress({ scanned: data.scanned, total: data.total, added: data.added, blacklisted: data.blacklisted });
             } else if (data.type === 'done') {
               setSyncStatus(data.message);
-              fetchDatabaseDomains(); // Refresh exactly when done
+              setSyncProgress(null);
+              fetchDatabaseDomains();
             } else if (data.type === 'error') {
               setSyncStatus('Error: ' + data.message);
+              setSyncProgress(null);
               alert(data.message);
             }
           } catch (e) {
@@ -195,6 +202,7 @@ export default function Home() {
       setTimeout(() => {
         setIsSyncing(false);
         setSyncStatus('');
+        setSyncProgress(null);
       }, 5000);
     }
   };
@@ -297,10 +305,22 @@ export default function Home() {
                 disabled={isSyncing}
                 className={`px-4 py-2 bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500/20 border border-emerald-500/50 rounded-lg text-sm transition-colors ${isSyncing ? 'opacity-50 cursor-not-allowed' : ''}`}
               >
-                {isSyncing ? 'Syncing...' : 'Sync Historical (Next 15)'}
+                {isSyncing ? '⏳ Syncing...' : '🔄 Full Sync'}
               </button>
+              {syncProgress && (
+                <div className="w-full max-w-[280px] mt-2">
+                  <div className="w-full bg-gray-800 rounded-full h-1.5 mb-1">
+                    <div className="bg-emerald-500 h-1.5 rounded-full transition-all" style={{ width: `${Math.round((syncProgress.scanned / syncProgress.total) * 100)}%` }}></div>
+                  </div>
+                  <div className="flex justify-between text-[10px] font-mono text-gray-500">
+                    <span>✅ {syncProgress.added}</span>
+                    <span>🚫 {syncProgress.blacklisted}</span>
+                    <span>{syncProgress.scanned}/{syncProgress.total}</span>
+                  </div>
+                </div>
+              )}
               {syncStatus && (
-                <div className="text-xs text-emerald-400/80 font-mono mt-1 max-w-[200px] text-right break-words animate-in fade-in">
+                <div className="text-xs text-emerald-400/80 font-mono mt-1 max-w-[280px] text-right break-words">
                   {syncStatus}
                 </div>
               )}

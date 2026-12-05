@@ -1,10 +1,33 @@
-import { NextResponse } from 'next/server';
 import { GoogleSpreadsheet } from 'google-spreadsheet';
 import { JWT } from 'google-auth-library';
 import fs from 'fs';
 import path from 'path';
 // @ts-ignore
 import whois from 'whois-json';
+
+// ─── State Management ─────────────────────────────────────────────────────────
+
+interface SyncState {
+    lastSyncDate: string;   // ISO date – resume point
+    blacklist: string[];    // domains confirmed dead / not-casino
+}
+
+const STATE_FILE = path.join(process.cwd(), 'sync_state.json');
+
+function loadState(): SyncState {
+    try {
+        if (fs.existsSync(STATE_FILE)) {
+            return JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+        }
+    } catch { /* corrupted – start fresh */ }
+    return { lastSyncDate: '', blacklist: [] };
+}
+
+function saveState(state: SyncState) {
+    fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2));
+}
+
+// ─── WHOIS helper ─────────────────────────────────────────────────────────────
 
 async function getWhoisData(domain: string) {
     try {
@@ -18,12 +41,12 @@ async function getWhoisData(domain: string) {
             registrantName: data.registrantName || data.registrant || data.adminName || 'N/A',
             registrantEmail: data.registrantEmail || data.registrantEmailAddress || emailValue || 'N/A'
         };
-    } catch (error) {
+    } catch {
         return { registrar: 'Error', registrantName: 'Error', registrantEmail: 'Error' };
     }
 }
 
-// ─── Casino Signature Detection ───────────────────────────────────────────
+// ─── Casino Signature Detection ───────────────────────────────────────────────
 
 interface CasinoAnalysis {
     isCasino: boolean;
@@ -33,7 +56,6 @@ interface CasinoAnalysis {
     providers: string[];
 }
 
-// White-label platform signatures (name → patterns to search in HTML)
 const PLATFORM_SIGNATURES: Record<string, RegExp> = {
     'SoftSwiss': /softswiss|gcb\.js|gc-launcher|softswiss\.com/i,
     'BetConstruct': /betconstruct|springbuilder|betconstruct\.com/i,
@@ -49,7 +71,6 @@ const PLATFORM_SIGNATURES: Record<string, RegExp> = {
     'Curacao eGaming': /curacao.*egaming|ceg\.cw/i,
 };
 
-// Game provider signatures
 const PROVIDER_SIGNATURES: Record<string, RegExp> = {
     'Pragmatic Play': /pragmaticplay|ppgames|pragmatic\s*play/i,
     'Evolution': /evolution.*gaming|evo-games|ezugi|evolutiongaming/i,
@@ -73,7 +94,6 @@ const PROVIDER_SIGNATURES: Record<string, RegExp> = {
     'Spinomenal': /spinomenal/i,
 };
 
-// License / regulator signatures
 const LICENSE_SIGNATURES: Record<string, RegExp> = {
     'Curacao': /cura[cç]ao|antillephone|8048\/JAZ|certi-trust|curaçao/i,
     'MGA': /mga\/|malta\s*gaming|lga\/cls/i,
@@ -87,13 +107,90 @@ const LICENSE_SIGNATURES: Record<string, RegExp> = {
     'Anjouan': /anjouan/i,
 };
 
-// Casino content keywords (need multiple matches to confirm)
 const CASINO_CONTENT_KEYWORDS = /\b(live\s*casino|slot\s*games?|free\s*spins|wagering|deposit\s*bonus|welcome\s*bonus|cashier|sportsbook|roulette|blackjack|baccarat|jackpot|no\s*deposit|play\s*now)\b/gi;
 
 const AFFILIATE_KEYWORDS = /affiliate|partner|referral|refer|associates|affiliates/i;
 const AFFILIATE_PATHS = ['/affiliates', '/partners', '/affiliate-program', '/affiliate', '/partner-program'];
 
-const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36';
+const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
+
+// ─── Smart Pre-Filter ─────────────────────────────────────────────────────────
+// Skip domains that are clearly NOT real casino sites (crt.sh noise)
+
+const JUNK_DOMAIN_PATTERNS = [
+    /\.hosted\.app$/,           // Firebase hosted apps / dev projects
+    /\.pages\.dev$/,            // Cloudflare Pages dev projects
+    /printrepair\.de$/,         // German spam domain farm
+    /borsan\.de$/,              // German spam domain farm
+    /kosmetik-stralsund\.de$/,  // German spam domain farm
+    /wingforum\.de$/,           // German spam domain farm
+    /ferienhaus-duemmer\.de$/,  // German spam domain farm
+    /women-in-technology\.de$/, // German spam domain farm
+    /kath-kirche-buehl\.de$/,   // German spam domain farm
+    /menschistmensch\.de$/,     // German spam domain farm
+    /menzenschwand\.eu$/,       // Spam domain farm
+    /knomacons\.ro$/,           // Spam domain farm
+    /congopetrole\.fr$/,        // Spam domain farm
+    /ligue-aura-ffse\.fr$/,     // Spam domain farm
+    /hamdah\.shop$/,            // Spam domain farm
+    /el-bez\.shop$/,            // Spam domain farm
+    /walkto\.ca$/,              // Spam domain farm
+    /nip\.io$/,                 // Dev tool wildcard DNS
+    /\.soulurns\.com$/,         // Spam domain
+    /sweetearthorganicfarm\.com$/, // Spam domain
+    /samsung-android-transfer\.com$/, // Spam domain
+    /ukrainian-language\.com$/,  // Spam domain
+    /\.gov\./,                  // Government sites
+    /\.edu\./,                  // Education sites
+    /\.gov$/,                   // Government TLDs
+    /\.edu$/,                   // Education TLDs
+];
+
+function isJunkDomain(domain: string): boolean {
+    // Skip if domain has too many dashes (usually spam/SEO junk)
+    const dashCount = (domain.match(/--/g) || []).length;
+    if (dashCount >= 2) return true;
+
+    // Skip domains with extremely long subdomains (spam signals)
+    const parts = domain.split('.');
+    if (parts.some(p => p.length > 50)) return true;
+
+    // Skip known junk patterns
+    return JUNK_DOMAIN_PATTERNS.some(pattern => pattern.test(domain));
+}
+
+// ─── Quick Liveness Check ─────────────────────────────────────────────────────
+
+async function isDomainAlive(domain: string): Promise<boolean> {
+    try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 8000);
+        const response = await fetch(`https://${domain}`, {
+            signal: controller.signal,
+            headers: { 'User-Agent': USER_AGENT },
+            redirect: 'follow',
+        });
+        clearTimeout(timeoutId);
+        return response.ok || response.status === 403; // 403 = site exists but blocks bots
+    } catch {
+        // Try HTTP as fallback
+        try {
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 5000);
+            const response = await fetch(`http://${domain}`, {
+                signal: controller.signal,
+                headers: { 'User-Agent': USER_AGENT },
+                redirect: 'follow',
+            });
+            clearTimeout(timeoutId);
+            return response.ok || response.status === 403;
+        } catch {
+            return false;
+        }
+    }
+}
+
+// ─── Casino Analysis ──────────────────────────────────────────────────────────
 
 async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
     const result: CasinoAnalysis = {
@@ -104,7 +201,6 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
         providers: [],
     };
 
-    // Step 1: Fetch homepage HTML
     let html = '';
     try {
         const controller = new AbortController();
@@ -114,15 +210,13 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
             headers: { 'User-Agent': USER_AGENT }
         });
         clearTimeout(timeoutId);
-        if (!response.ok) return result; // Site not accessible
+        if (!response.ok) return result;
         html = await response.text();
-    } catch (e) {
-        return result; // Site offline
+    } catch {
+        return result;
     }
 
-    const htmlLower = html.toLowerCase();
-
-    // Step 2: Detect white-label platform
+    // Detect white-label platform
     for (const [name, regex] of Object.entries(PLATFORM_SIGNATURES)) {
         if (regex.test(html)) {
             result.platform = name;
@@ -130,14 +224,14 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
         }
     }
 
-    // Step 3: Detect game providers
+    // Detect game providers
     for (const [name, regex] of Object.entries(PROVIDER_SIGNATURES)) {
         if (regex.test(html)) {
             result.providers.push(name);
         }
     }
 
-    // Step 4: Detect license
+    // Detect license
     for (const [name, regex] of Object.entries(LICENSE_SIGNATURES)) {
         if (regex.test(html)) {
             result.license = name;
@@ -145,18 +239,16 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
         }
     }
 
-    // Step 5: Count casino content keywords
+    // Count casino content keywords
     const keywordMatches = html.match(CASINO_CONTENT_KEYWORDS) || [];
 
-    // Step 6: Determine if this is a real casino
-    // Must have at least ONE of: platform, game provider, or (license + 3 keywords)
+    // Determine if this is a real casino
     if (result.platform || result.providers.length >= 1 || (result.license && keywordMatches.length >= 3) || keywordMatches.length >= 5) {
         result.isCasino = true;
     }
 
-    // Step 7: If casino confirmed, search for affiliate link
+    // If casino confirmed, search for affiliate link
     if (result.isCasino) {
-        // Scan HTML href attributes
         const hrefRegex = /href=["']([^"']*)["']/gi;
         let match;
         while ((match = hrefRegex.exec(html)) !== null) {
@@ -167,7 +259,6 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
             }
         }
 
-        // If not found in HTML, probe common paths
         if (!result.affiliateLink) {
             for (const p of AFFILIATE_PATHS) {
                 try {
@@ -179,7 +270,7 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
                     });
                     clearTimeout(tid);
                     if (resp.ok) { result.affiliateLink = `https://${domain}${p}`; break; }
-                } catch (e) { /* skip */ }
+                } catch { /* skip */ }
             }
         }
     }
@@ -187,7 +278,11 @@ async function analyzeCasinoSite(domain: string): Promise<CasinoAnalysis> {
     return result;
 }
 
-export async function POST(request: Request) {
+// ─── Main Endpoint ────────────────────────────────────────────────────────────
+
+const MAX_RUNTIME_MS = 4.5 * 60 * 1000; // 4.5 minutes (safe for Vercel/local)
+
+export async function POST() {
     const encoder = new TextEncoder();
     const stream = new ReadableStream({
         async start(controller) {
@@ -195,9 +290,17 @@ export async function POST(request: Request) {
                 controller.enqueue(encoder.encode(JSON.stringify(msg) + '\n'));
             };
 
-            try {
-                sendMsg({ type: 'status', message: '🔍 Analyzing historical data...' });
+            const startTime = Date.now();
+            const isTimeUp = () => (Date.now() - startTime) > MAX_RUNTIME_MS;
 
+            try {
+                sendMsg({ type: 'status', message: '🔍 Loading state & historical data...' });
+
+                // ── Load state ──
+                const state = loadState();
+                const blacklistSet = new Set(state.blacklist);
+
+                // ── Load historical domains ──
                 const historicalFile = path.join(process.cwd(), 'historical_domains.json');
                 if (!fs.existsSync(historicalFile)) {
                     sendMsg({ type: 'error', message: 'Historical data not found. Please run the fetch script.' });
@@ -212,12 +315,13 @@ export async function POST(request: Request) {
                     return;
                 }
 
+                // ── Connect to Google Sheets ──
                 const serviceAccountEmail = process.env.GOOGLE_SERVICE_ACCOUNT_EMAIL;
                 const privateKey = process.env.GOOGLE_PRIVATE_KEY?.replace(/\\n/g, '\n');
                 const sheetId = process.env.GOOGLE_SHEET_ID;
 
                 if (!serviceAccountEmail || !privateKey || !sheetId) {
-                    sendMsg({ type: 'error', message: 'Server configuration error.' });
+                    sendMsg({ type: 'error', message: 'Server configuration error (missing Google credentials).' });
                     controller.close();
                     return;
                 }
@@ -237,53 +341,86 @@ export async function POST(request: Request) {
                 const rows = await sheet.getRows();
                 const existingDomains = new Set(rows.map(row => row.get('Domain')));
 
+                // ── Filter candidates ──
                 const STRICT_REGEX = /casino|poker|roulette|blackjack|baccarat|sportsbook|gamble|gambling|betting|1xbet|igaming|jackpot|lucky|lotto|lottery|777|pokies|punt|wager|croupier|(?:^|[-.0-9])(bet|bets|slot|slots|win|wins|winner|spin|spins|vegas|crypto|play|game|games|bonus|cash|gold|fortune|royal|king|diamond|joker)(?:$|[-.0-9])/i;
 
-                // Find ALL matching domains not yet in the sheet (full rescan of history)
-                sendMsg({ type: 'status', message: `⚙️ Scanning all ${data.length} historical domains against extended keywords...` });
-                const missingDomains = data.filter((item: any) => {
-                    const isNew = !existingDomains.has(item.domain);
-                    const matchesRegex = STRICT_REGEX.test(item.domain);
-                    return isNew && matchesRegex;
+                const lastSyncDate = state.lastSyncDate ? new Date(state.lastSyncDate) : null;
+
+                sendMsg({ type: 'status', message: `⚙️ Filtering ${data.length} historical domains...${lastSyncDate ? ` (from ${lastSyncDate.toISOString().split('T')[0]})` : ' (full scan)'}` });
+
+                const candidates = data.filter((item: any) => {
+                    // Skip if already in Sheets
+                    if (existingDomains.has(item.domain)) return false;
+                    // Skip if blacklisted
+                    if (blacklistSet.has(item.domain)) return false;
+                    // Skip if doesn't match casino keywords
+                    if (!STRICT_REGEX.test(item.domain)) return false;
+                    // Skip junk domains (spam, dev projects, gov, edu)
+                    if (isJunkDomain(item.domain)) return false;
+                    // If we have a lastSyncDate, only process newer domains
+                    if (lastSyncDate) {
+                        const itemDate = new Date(item.live_date);
+                        if (itemDate <= lastSyncDate) return false;
+                    }
+                    return true;
                 });
 
-                missingDomains.sort((a: any, b: any) => new Date(b.live_date).getTime() - new Date(a.live_date).getTime());
+                // Sort newest first
+                candidates.sort((a: any, b: any) => new Date(b.live_date).getTime() - new Date(a.live_date).getTime());
 
-                sendMsg({ type: 'status', message: `📊 Found ${missingDomains.length} unscanned domains matching keywords` });
+                sendMsg({ type: 'status', message: `📊 Found ${candidates.length} new domains to scan (${blacklistSet.size} already blacklisted)` });
 
-                // Use a smaller batch to prevent Vercel execution timeouts
-                const batch = missingDomains.slice(0, 15);
-                const remaining = missingDomains.length - batch.length;
+                if (candidates.length === 0) {
+                    sendMsg({ type: 'done', message: `✅ All caught up! No new domains to process. (${blacklistSet.size} blacklisted, ${existingDomains.size} in Sheets)` });
+                    controller.close();
+                    return;
+                }
 
-                // ─── Phase 1: Add new domains ─────────────────────────────────
-                sendMsg({ type: 'status', message: `🚀 Phase 1: Processing ${batch.length} new domains... (${remaining} remaining in queue)` });
-                const toAdd = [];
+                // ── Process all candidates ──
+                let addedCount = 0;
+                let blacklistedCount = 0;
+                let scannedCount = 0;
+                let latestActiveDate = state.lastSyncDate;
+                const toAdd: any[] = [];
 
-                for (let i = 0; i < batch.length; i++) {
-                    const item = batch[i];
-                    sendMsg({ type: 'status', message: `🔎 Analyzing: ${item.domain} (${i + 1}/${batch.length})...` });
+                for (let i = 0; i < candidates.length; i++) {
+                    // Check time limit
+                    if (isTimeUp()) {
+                        sendMsg({ type: 'status', message: `⏰ Time limit reached. Processed ${scannedCount}/${candidates.length}. Remaining will be handled on next sync.` });
+                        break;
+                    }
 
-                    const analysis = await analyzeCasinoSite(item.domain);
+                    const item = candidates[i];
+                    scannedCount++;
 
-                    if (!analysis.isCasino) {
-                        sendMsg({ type: 'status', message: `⛔ Not a casino: ${item.domain} (Skipping)` });
+                    sendMsg({ type: 'progress', message: `🔎 [${scannedCount}/${candidates.length}] Checking: ${item.domain}`, scanned: scannedCount, total: candidates.length, added: addedCount, blacklisted: blacklistedCount });
+
+                    // ── Step 1: Quick liveness check ──
+                    const alive = await isDomainAlive(item.domain);
+                    if (!alive) {
+                        blacklistSet.add(item.domain);
+                        blacklistedCount++;
+                        sendMsg({ type: 'progress', message: `💀 Dead: ${item.domain} → blacklisted`, scanned: scannedCount, total: candidates.length, added: addedCount, blacklisted: blacklistedCount });
                         continue;
                     }
 
-                    const detectedInfo = [
-                        analysis.platform ? `Platform: ${analysis.platform}` : '',
-                        analysis.license ? `License: ${analysis.license}` : '',
-                        analysis.providers.length > 0 ? `Providers: ${analysis.providers.slice(0, 3).join(', ')}` : '',
-                    ].filter(Boolean).join(' | ');
-                    sendMsg({ type: 'status', message: `🎰 Confirmed casino: ${item.domain} — ${detectedInfo}` });
+                    // ── Step 2: Casino analysis ──
+                    const analysis = await analyzeCasinoSite(item.domain);
+                    if (!analysis.isCasino) {
+                        blacklistSet.add(item.domain);
+                        blacklistedCount++;
+                        sendMsg({ type: 'progress', message: `⛔ Not a casino: ${item.domain} → blacklisted`, scanned: scannedCount, total: candidates.length, added: addedCount, blacklisted: blacklistedCount });
+                        continue;
+                    }
 
-                    sendMsg({ type: 'status', message: `✅ Validating WHOIS for: ${item.domain}...` });
+                    // ── Step 3: WHOIS data ──
                     const whoisInfo = await getWhoisData(item.domain);
 
+                    // ── Step 4: Save to batch ──
                     toAdd.push({
                         Domain: item.domain,
-                        Timestamp: `[Incremental Sync] ${new Date().toLocaleString()}`,
-                        DateLive: item.live_date.split(' ')[0],
+                        Timestamp: `[Sync] ${new Date().toLocaleString()}`,
+                        DateLive: item.live_date.split('T')[0],
                         Registrar: whoisInfo.registrar,
                         'Registrant Name': whoisInfo.registrantName,
                         'Registrant Email': whoisInfo.registrantEmail,
@@ -292,67 +429,59 @@ export async function POST(request: Request) {
                         'Providers': analysis.providers.slice(0, 5).join(', '),
                         'Affiliate Link': analysis.affiliateLink
                     });
+                    addedCount++;
 
+                    // Update latest active date
+                    if (!latestActiveDate || item.live_date > latestActiveDate) {
+                        latestActiveDate = item.live_date;
+                    }
+
+                    const info = [
+                        analysis.platform ? `Platform: ${analysis.platform}` : '',
+                        analysis.license ? `License: ${analysis.license}` : '',
+                        analysis.providers.length > 0 ? `Providers: ${analysis.providers.slice(0, 3).join(', ')}` : '',
+                    ].filter(Boolean).join(' | ');
+
+                    sendMsg({ type: 'progress', message: `🎰 Casino confirmed: ${item.domain} — ${info}`, scanned: scannedCount, total: candidates.length, added: addedCount, blacklisted: blacklistedCount });
+
+                    // Save to Sheets in batches of 10 to avoid losing data on crash
+                    if (toAdd.length >= 10) {
+                        sendMsg({ type: 'status', message: `💾 Saving batch of ${toAdd.length} to Google Sheets...` });
+                        await sheet.addRows(toAdd);
+                        toAdd.length = 0; // clear batch
+                    }
+
+                    // Small delay to be nice to target servers
                     await new Promise(r => setTimeout(r, 200));
                 }
 
+                // Save remaining batch
                 if (toAdd.length > 0) {
-                    sendMsg({ type: 'status', message: `💾 Saving ${toAdd.length} new verified casinos...` });
+                    sendMsg({ type: 'status', message: `💾 Saving final batch of ${toAdd.length} to Google Sheets...` });
                     await sheet.addRows(toAdd);
-                    sendMsg({ type: 'status', message: `✅ Added ${toAdd.length} new domains.` });
-                } else {
-                    sendMsg({ type: 'status', message: `📭 No new verified casinos in this batch.` });
                 }
 
-                // ─── Phase 2: Update existing rows missing Platform/License ───
-                sendMsg({ type: 'status', message: '🔄 Phase 2: Updating existing rows missing casino data...' });
-                const rowsToUpdate = rows.filter(row => {
-                    const domain = row.get('Domain');
-                    const hasPlatform = row.get('Platform');
-                    const hasLicense = row.get('License');
-                    const hasProviders = row.get('Providers');
-                    // Update rows that exist but have no platform/license/providers data
-                    return domain && !hasPlatform && !hasLicense && !hasProviders;
+                // ── Save state ──
+                state.blacklist = Array.from(blacklistSet);
+                if (latestActiveDate) {
+                    state.lastSyncDate = latestActiveDate;
+                }
+                saveState(state);
+
+                const remaining = candidates.length - scannedCount;
+                sendMsg({
+                    type: 'done',
+                    message: `🎉 Sync complete! Scanned: ${scannedCount} | Added: ${addedCount} casinos | Blacklisted: ${blacklistedCount}${remaining > 0 ? ` | ${remaining} remaining (click again to continue)` : ''} | Total blacklist: ${blacklistSet.size}`
                 });
-
-                const updateBatch = rowsToUpdate.slice(0, 10); // Max 10 per run to avoid timeouts
-                let updatedCount = 0;
-
-                for (let i = 0; i < updateBatch.length; i++) {
-                    const row = updateBatch[i];
-                    const domain = row.get('Domain');
-                    sendMsg({ type: 'status', message: `🔄 Re-analyzing existing: ${domain} (${i + 1}/${updateBatch.length})...` });
-
-                    const analysis = await analyzeCasinoSite(domain);
-
-                    if (analysis.isCasino) {
-                        row.set('Platform', analysis.platform || '');
-                        row.set('License', analysis.license || '');
-                        row.set('Providers', analysis.providers.slice(0, 5).join(', '));
-                        if (!row.get('Affiliate Link') && analysis.affiliateLink) {
-                            row.set('Affiliate Link', analysis.affiliateLink);
-                        }
-                        await row.save();
-                        updatedCount++;
-                        const info = [analysis.platform, analysis.license].filter(Boolean).join(' | ') || 'keywords detected';
-                        sendMsg({ type: 'status', message: `🎰 Updated: ${domain} — ${info}` });
-                    } else {
-                        // Mark as checked but not a casino to avoid re-checking
-                        row.set('Platform', 'N/A');
-                        await row.save();
-                        sendMsg({ type: 'status', message: `⛔ ${domain} — not verified as casino (marked N/A)` });
-                    }
-
-                    await new Promise(r => setTimeout(r, 300));
-                }
-
-                const totalUpdated = toAdd.length + updatedCount;
-                const remainingToUpdate = rowsToUpdate.length - updateBatch.length;
-                sendMsg({ type: 'done', message: `🎉 Done! Added ${toAdd.length} new casinos, updated ${updatedCount} existing rows. ${remaining > 0 ? `(${remaining} new left)` : ''} ${remainingToUpdate > 0 ? `(${remainingToUpdate} existing left to update)` : ''}` });
 
                 controller.close();
             } catch (error: any) {
                 console.error('Error syncing history:', error);
+                // Save state even on error to preserve blacklist progress
+                try {
+                    const state = loadState();
+                    saveState(state);
+                } catch { /* ignore save errors */ }
                 sendMsg({ type: 'error', message: `Sync failed: ${error.message || 'Unknown error'}` });
                 controller.close();
             }
